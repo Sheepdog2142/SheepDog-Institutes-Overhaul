@@ -1,0 +1,3962 @@
+[
+{
+"mod": "Benjee10_Orion",
+"rel": "BOLE/Parts/SLS_BOLE_booster.cfg",
+"name": "benjee10_SLS_BOLE_booster",
+"title": "BO-L5 Advanced Solid Rocket Motor",
+"cat": "Engine",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 4000.0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "BOLE/Parts/SLS_BOLE_decoupler.cfg",
+"name": "benjee10_SLS_BOLE_decoupler",
+"title": "BL-OC Radially Attached Separator System",
+"cat": "Coupling",
+"tech": "composites",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "BOLE/Parts/SLS_BOLE_sepMotor.cfg",
+"name": "benjee10_SLS_BOLE_sepMotor",
+"title": "BO-ILS Integrated Linear Separation Motor",
+"cat": "Engine",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 20.0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "BOLE/Parts/SLS_SRB_sepMotor.cfg",
+"name": "Benjee10_SLS_boosterSepMotor",
+"title": "SRB Separation Motor Cluster",
+"cat": "Engine",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 20.0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Booster/FX/PlumeParty/Vapor/vent.cfg",
+"name": "pp_vvthin",
+"title": "Plume Party Vapor Vent Thin",
+"cat": "Structural",
+"tech": "engineering101",
+"crew": "0",
+"thrust": 1.0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_adapter.cfg",
+"name": "benjee10_HLS_adapter",
+"title": "LSTV-A Structural Adapter",
+"cat": "Coupling",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_avionics.cfg",
+"name": "benjee10_HLS_avionics",
+"title": "LSTV-D Avionics and Control Module",
+"cat": "FuelTank",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_cargoBox.cfg",
+"name": "benjee10_HLS_cargoBox",
+"title": "LSTV-CX Stowage Module",
+"cat": "Cargo",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_cargoRack.cfg",
+"name": "benjee10_HLS_cargoRack",
+"title": "LSTV-C Advanced Structural Hardpoint",
+"cat": "Structural",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_fuelCell.cfg",
+"name": "benjee10_HLS_fuelCell",
+"title": "HL-CFC Cryogenic Fuel Cell",
+"cat": "Electrical",
+"tech": "largeElectrics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_handrail1.cfg",
+"name": "benjee10_HLS_handrail1",
+"title": "RA1-L Workplace Accident Prevention System",
+"cat": "Structural",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_handrail2.cfg",
+"name": "benjee10_HLS_handrail2",
+"title": "RA1-L Workplace Accident Prevention System (Curved)",
+"cat": "Structural",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_ladder.cfg",
+"name": "benjee10_HLS_ladder",
+"title": "LSTV-C Kerbal Transportation System",
+"cat": "Utility",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_leg.cfg",
+"name": "benjee10_HLS_leg",
+"title": "LSTV-L Heavy Landing Strut",
+"cat": "Ground",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_mount.cfg",
+"name": "benjee10_HLS_mount",
+"title": "LSTV-T Quad Engine Adapter",
+"cat": "Structural",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_pod.cfg",
+"name": "benjee10_HLS_pod",
+"title": "OR-CB \"Sojourn\" Command Cabin",
+"cat": "Pods",
+"tech": "commandModules",
+"crew": "4",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_tank.cfg",
+"name": "benjee10_HLS_tank",
+"title": "LSTV-F2 Cryogenic Fuel Tank",
+"cat": "FuelTank",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/HLS_tankHalf.cfg",
+"name": "benjee10_HLS_tankHalf",
+"title": "LSTV-F1 Cryogenic Fuel Tank",
+"cat": "FuelTank",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_abort_abortMotor.cfg",
+"name": "benjee10_orion_abort_abortMotor",
+"title": "OR-A3 Launch Abort Motor",
+"cat": "Utility",
+"tech": "landing",
+"crew": "0",
+"thrust": 750.0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_abort_adapter.cfg",
+"name": "benjee10_orion_abort_adapter",
+"title": "OR-A2 Structural Adapter (0.625m to 1.25m)",
+"cat": "Structural",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_abort_attitudeMotor.cfg",
+"name": "benjee10_orion_abort_attitudeMotor",
+"title": "OR-A4 Abort Guidance Unit",
+"cat": "Control",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_abort_BPC.cfg",
+"name": "benjee10_orion_abort_BPC",
+"title": "OR-A1 Abort Boost Protective Cover",
+"cat": "Coupling",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_abort_cone.cfg",
+"name": "benjee10_orion_abort_cone",
+"title": "OR-A5 Aerodynamic Nose Cone",
+"cat": "Aero",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_abort_jetMotor.cfg",
+"name": "benjee10_orion_abort_jetMotor",
+"title": "OR-A3 Abort Jettison Motor",
+"cat": "Utility",
+"tech": "landing",
+"crew": "0",
+"thrust": 200.0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_auxThruster1.cfg",
+"name": "benjee10_orion_auxThruster1",
+"title": "OR-T2A Auxiliary Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_auxThruster2.cfg",
+"name": "benjee10_orion_auxThruster2",
+"title": "OR-T2B Auxiliary Thruster Pair",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_Capsule.cfg",
+"name": "benjee10_orion_Capsule",
+"title": "OR-C 'Odyssey' Command Module",
+"cat": "Pods",
+"tech": "commandModules",
+"crew": "4",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_decoupler.cfg",
+"name": "benjee10_orion_decoupler",
+"title": "OR-SM1 Decoupler",
+"cat": "Coupling",
+"tech": "commandModules",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_drogueChute.cfg",
+"name": "benjee10_orion_drogueChute",
+"title": "OR-PD1 Drogue Parachute",
+"cat": "Utility",
+"tech": "survivability",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_drogueChuteDouble.cfg",
+"name": "benjee10_orion_drogueChuteDouble",
+"title": "OR-PD2 Drogue Parachute (double)",
+"cat": "Utility",
+"tech": "survivability",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_fairingPanel.cfg",
+"name": "benjee10_orion_fairingPanel",
+"title": "OR-F Fairing Panel",
+"cat": "Payload",
+"tech": "composites",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_forwardBayCover.cfg",
+"name": "benjee10_orion_forwardBayCover",
+"title": "OR-CF Forward Bay Cover",
+"cat": "Aero",
+"tech": "composites",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_heatShield.cfg",
+"name": "benjee10_orion_heatShield",
+"title": "OR-CH Heat Shield (3.125m)",
+"cat": "Thermal",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_mainChute.cfg",
+"name": "benjee10_orion_mainChute",
+"title": "OR-PM1 Main Parachute",
+"cat": "Utility",
+"tech": "survivability",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_mainChuteTriple.cfg",
+"name": "benjee10_orion_mainChuteTriple",
+"title": "OR-PM3 Main Parachute (Triple)",
+"cat": "Utility",
+"tech": "survivability",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_opticalComms.cfg",
+"name": "benjee10_orion_opticalComms",
+"title": "OR-OCS Optical Communications System",
+"cat": "Communication",
+"tech": "electronics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_RCS.cfg",
+"name": "benjee10_orion_RCS",
+"title": "OR-T1 RCS Thruster Block",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_serviceModule.cfg",
+"name": "benjee10_orion_serviceModule",
+"title": "OR-SM-A Service Tank",
+"cat": "FuelTank",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_serviceModule_half.cfg",
+"name": "benjee10_orion_serviceModule_half",
+"title": "OR-SM-B Service Tank",
+"cat": "FuelTank",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_SM_adapter.cfg",
+"name": "benjee10_orion_SM_adapter",
+"title": "OR-SM-A Service Module Adapter",
+"cat": "Coupling",
+"tech": "composites",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_solarArray.cfg",
+"name": "benjee10_orion_solarArray",
+"title": "OR-SM-E Tracking Solar Array",
+"cat": "Electrical",
+"tech": "advElectrics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_stageAdapter_2-5.cfg",
+"name": "benjee10_orion_stageAdapter_2-5",
+"title": "OR-SA2-5 Orion Stage Adapter (2.5m)",
+"cat": "Structural",
+"tech": "largeVolumeContainment",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_stageAdapter_3-125.cfg",
+"name": "benjee10_orion_stageAdapter_3-125",
+"title": "OR-SA3-125 Orion Stage Adapter (3.125m)",
+"cat": "Structural",
+"tech": "largeVolumeContainment",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_stageAdapter_3-75.cfg",
+"name": "benjee10_orion_stageAdapter_3-75",
+"title": "OR-SA3-75 Orion Stage Adapter (3.75m)",
+"cat": "Structural",
+"tech": "largeVolumeContainment",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "Orion/Parts/orion_starTracker.cfg",
+"name": "benjee10_orion_starTracker",
+"title": "OR-TRC Star Tracker Navigation System",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_coreStage.cfg",
+"name": "benjee10_SLS_coreStage",
+"title": "SL-F Cryogenic Fuel Tank",
+"cat": "FuelTank",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_engineSection.cfg",
+"name": "benjee10_SLS_engineSection",
+"title": "SL-E Quad Engine Housing",
+"cat": "Structural",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_EUS.cfg",
+"name": "benjee10_SLS_EUS",
+"title": "SL-IB Cryogenic Upper Stage",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_EUS_interstage.cfg",
+"name": "benjee10_SLS_EUS_interstage",
+"title": "SL-I Tubular Aerodynamic Adapter",
+"cat": "Coupling",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_fairing.cfg",
+"name": "benjee10_SLS_fairing",
+"title": "SL-PLF Adjustable Payload Fairing",
+"cat": "Payload",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_LVSA.cfg",
+"name": "benjee10_SLS_LVSA",
+"title": "SL-A Conical Aerodynamic Adapter",
+"cat": "Structural",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_USA_cone.cfg",
+"name": "benjee10_SLS_USA_cone",
+"title": "SL-SA-C Monolithic Nose Cone",
+"cat": "Payload",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_USA_fairing.cfg",
+"name": "benjee10_SLS_USA_fairing",
+"title": "SL-SA-F Monolithic Fairing Adapter",
+"cat": "Payload",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_Orion",
+"rel": "SLS/Parts/SLS_USA_fairingBase.cfg",
+"name": "benjee10_SLS_USA_fairingBase",
+"title": "SL-SA-P Payload Adapter",
+"cat": "Payload",
+"tech": "advFuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Astra/AstraAether.cfg",
+"name": "AstraAether",
+"title": "Elana Liquid Fuel Vaccuum Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 1.5
+},
+{
+"mod": "KODS",
+"rel": "Parts/Astra/AstraDelphin.cfg",
+"name": "AstraDelphin",
+"title": "Gentile Liquid Fuel Engine Cluster",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 72.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Astra/AstraFairing.cfg",
+"name": "AstraFairing",
+"title": "Kodiak Interstage Fairing",
+"cat": "Payload",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Astra/AstraS1.cfg",
+"name": "AstraS1",
+"title": "Kodiak-3.X First Stage Liquid Fuel Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Astra/AstraS2.cfg",
+"name": "AstraS2",
+"title": "Kodiak Second Stage Liquid Fuel Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/Electronbattery.cfg",
+"name": "ElectronBattery",
+"title": "Positron Stage 2 Battery",
+"cat": "Electrical",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/ElectronFairingBase.cfg",
+"name": "ElectronFairingBase",
+"title": "Positron 0.9375m Fairing Base",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/ElectronInterstage.cfg",
+"name": "ElectronInterstage",
+"title": "Positron Interstage",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/ElectronInterstageReusable.cfg",
+"name": "ElectronInterstageReusable",
+"title": "Positron Interstage Reusable",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/ElectronPayloadAdapter.cfg",
+"name": "ElectronPayloadAdapter",
+"title": "Positron Payload Adapter",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/ElectronS1.cfg",
+"name": "ElectronS1",
+"title": "Positron First Stage Liquid Fuel Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/ElectronS2.cfg",
+"name": "ElectronS2",
+"title": "Positron Second Stage Liquid Fuel Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/ElectronS2Mount.cfg",
+"name": "ElectronS2Mount",
+"title": "Positron Engine Mount",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/Photon.cfg",
+"name": "Photon",
+"title": "Gluon Kickstage",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0.1
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/PhotonExplorer.cfg",
+"name": "PhotonExplorer",
+"title": "Kaih\u014dpara Kickstage",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0.2
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/Rutherford.cfg",
+"name": "Rutherford",
+"title": "Anderson Liquid Fuel Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 12.5
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/RutherfordCluster.cfg",
+"name": "RutherfordCluster",
+"title": "Anderson Liquid Fuel Engine Cluster",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 101.3
+},
+{
+"mod": "KODS",
+"rel": "Parts/Electron/RutherfordVaccuum.cfg",
+"name": "RutherfordVaccuum",
+"title": "Anderson Liquid Fuel Vaccuum Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 13.4
+},
+{
+"mod": "KODS",
+"rel": "Parts/Helios/Deneb.cfg",
+"name": "Deneb",
+"title": "Mueller Liquid Methane Vacuum Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 17.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Helios/HeliosMount.cfg",
+"name": "HeliosMount",
+"title": "Selene Engine Mount",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Helios/HeliosPayloadAdapter.cfg",
+"name": "HeliosPayloadAdapter",
+"title": "Selene Payload Adapter",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Helios/HeliosTank.cfg",
+"name": "HeliosTank",
+"title": "Selene Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/Archimedes.cfg",
+"name": "Archimedes",
+"title": "Diogenes Liquid Methane Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 366.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/ArchimedesVac.cfg",
+"name": "ArchimedesVac",
+"title": "Diogenes Liquid Methane Vacuum Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 450.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NeutronEngineMount.cfg",
+"name": "NeutronEngineMount",
+"title": "Muon Engine Mount",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NeutronFairing.cfg",
+"name": "NeutronFairing",
+"title": "Muon Fairing",
+"cat": "Pods",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NeutronInterstage.cfg",
+"name": "NeutronInterstage",
+"title": "Muon Interstage",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NeutronLeg.cfg",
+"name": "NeutronLeg",
+"title": "Muon Integrated Landing Gear",
+"cat": "Pods",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NeutronPayloadAdapter.cfg",
+"name": "NeutronPayloadAdapter",
+"title": "Muon Payload Adapter",
+"cat": "Payload",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NeutronS1Tank.cfg",
+"name": "NeutronS1Tank",
+"title": "Muon First Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NeutronS2Mount.cfg",
+"name": "NeutronS2Mount",
+"title": "Muon Second Stage Mount",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NS2EngineMount.cfg",
+"name": "NS2EngineMount",
+"title": "Muon Engine Mount",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Neutron/NS2Tank.cfg",
+"name": "NS2Tank",
+"title": "Muon Second Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/Aeon.cfg",
+"name": "Aeon",
+"title": "Ellis-1 Liquid Methane Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 28.3
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/AeonCluster.cfg",
+"name": "AeonCluster",
+"title": "Ellis-1 Liquid Methane Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 229.2
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/AeonVac.cfg",
+"name": "AeonVac",
+"title": "Ellis-1 Liquid Methane Vacuum Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 31.6
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/TerranCone.cfg",
+"name": "TerranCone",
+"title": "Gaian Nose Cone",
+"cat": "Aero",
+"tech": "flightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/TerranFairing.cfg",
+"name": "TerranFairing",
+"title": "Gaian Payload Fairing",
+"cat": "Payload",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/TerranInterstage.cfg",
+"name": "TerranInterstage",
+"title": "Gaian Interstage",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/TerranS1.cfg",
+"name": "TerranS1",
+"title": "Gaian First Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/TerranS2.cfg",
+"name": "TerranS2",
+"title": "Gaian Second Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Terran1/TerranS2Mount.cfg",
+"name": "TerranS2Mount",
+"title": "Gaian Engine Mount",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/BE4.cfg",
+"name": "BE4",
+"title": "KE-4 Liquid Methane Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 920.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/CentaurVMount.cfg",
+"name": "CentaurVMount",
+"title": "Inon-V Engine Mounting Plate",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/CentaurVTank.cfg",
+"name": "CentaurVTank",
+"title": "Inon-V Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/CentaurVTankFoil.cfg",
+"name": "CentaurVTankFoil",
+"title": "Inon-V ACES Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/KODSbluedog_AtlasV_GEM63.cfg",
+"name": "KODSbluedog_AtlasV_GEM63",
+"title": "Valkyrie Muo-CGR63-S1080 \"Diamond\" Solid Rocket Booster",
+"cat": "Engine",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 373.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/KODSbluedog_AtlasV_SRMDecoupler.cfg",
+"name": "KODSbluedog_AtlasV_SRMDecoupler",
+"title": "Valkyrie Muo-5GADC Radial Decoupler",
+"cat": "Coupling",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanAdapter.cfg",
+"name": "VulcanAdapter",
+"title": "Valkyrie Adapter Interstage",
+"cat": "Coupling",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanCone.cfg",
+"name": "VulcanCone",
+"title": "Valkyrie 3.5m Nose Cone",
+"cat": "Aero",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 30.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanCoreDecoupler.cfg",
+"name": "VulcanCoreDecoupler",
+"title": "Valkyrie 3.5m Radial Decoupler",
+"cat": "Coupling",
+"tech": "generalConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanFairing.cfg",
+"name": "VulcanFairing",
+"title": "Valkyrie 3.5m Payload Fairing",
+"cat": "Payload",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanFairingWide.cfg",
+"name": "VulcanFairingWide",
+"title": "Valkyrie 4.375m Payload Fairing",
+"cat": "Payload",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanInterstage.cfg",
+"name": "VulcanInterstage",
+"title": "Valkyrie Inon-V Interstage",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanMount.cfg",
+"name": "VulcanMount",
+"title": "Valkyrie Engine Mount",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanPayloadAdapter.cfg",
+"name": "VulcanPayloadAdapter",
+"title": "Valkyrie Payload Adapter",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Vulcan/VulcanTank.cfg",
+"name": "VulcanTank",
+"title": "Valkyrie Core Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueFairing.cfg",
+"name": "ZhuqueFairing",
+"title": "Suzaku 2.25m Payload Fairing",
+"cat": "Payload",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueInterstage.cfg",
+"name": "ZhuqueInterstage",
+"title": "Suzaku Interstage",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuquePayloadAdapter.cfg",
+"name": "ZhuquePayloadAdapter",
+"title": "Suzaku Payload Adapter",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueRCS.cfg",
+"name": "ZhuqueRCS",
+"title": "Suzaku RCS Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueRetroMotor.cfg",
+"name": "ZhuqueRetroMotor",
+"title": "Suzaku Retro Motor",
+"cat": "Engine",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 100.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueS1.cfg",
+"name": "ZhuqueS1",
+"title": "Suzaku First Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueS1Engine.cfg",
+"name": "ZhuqueS1Engine",
+"title": "TR-13 Cryogenic Engine Cluster",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 1036.6
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueS2.cfg",
+"name": "ZhuqueS2",
+"title": "Suzaku Second Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueS2Engine.cfg",
+"name": "ZhuqueS2Engine",
+"title": "TR-12 Liquid Methane Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 303.6
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque/ZhuqueVernier.cfg",
+"name": "ZhuqueVernier",
+"title": "TR-11 Liquid Methane Vernier Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 4.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/TQ12.cfg",
+"name": "TQ12",
+"title": "TR-12A Liquid Methane Vacuum Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 250.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/TQ15.cfg",
+"name": "TQ15",
+"title": "TR-15A Liquid Methane Vacuum Engine",
+"cat": "Propulsion",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 450.0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Fairing.cfg",
+"name": "ZQ3Fairing",
+"title": "Suzaku-3 3.25m Payload Fairing",
+"cat": "Payload",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3GridFin.cfg",
+"name": "ZQ3GridFin",
+"title": "Suzaku-3 Grid Fin",
+"cat": "Aero",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Interstage.cfg",
+"name": "ZQ3Interstage",
+"title": "Suzaku-3 Interstage",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3InterstageRCS.cfg",
+"name": "ZQ3InterstageRCS",
+"title": "Suzaku-3 Interstage RCS Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Leg.cfg",
+"name": "ZQ3Leg",
+"title": "Suzaku-3 Landing Leg",
+"cat": "Ground",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3PayloadAdapter.cfg",
+"name": "ZQ3PayloadAdapter",
+"title": "Suzaku-3 Payload Adapter",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3RCSBig.cfg",
+"name": "ZQ3RCSBig",
+"title": "Suzaku-3 Quad RCS Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3RCSSmall.cfg",
+"name": "ZQ3RCSSmall",
+"title": "Suzaku-3 Duo RCS Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Stage1.cfg",
+"name": "ZQ3Stage1",
+"title": "Suzaku-3 First Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Stage1EngineMount.cfg",
+"name": "ZQ3Stage1EngineMount",
+"title": "Suzaku-3 Engine Mount",
+"cat": "Coupling",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Stage2.cfg",
+"name": "ZQ3Stage2",
+"title": "Suzaku-3 Second Stage Cryogenic Tank",
+"cat": "FuelTank",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Stage2EngineMount.cfg",
+"name": "ZQ3Stage2EngineMount",
+"title": "Suzaku-3 Stage 2 Engine Mount",
+"cat": "Structural",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KODS",
+"rel": "Parts/Zhuque3/ZQ3Strake.cfg",
+"name": "ZQ3Strake",
+"title": "Suzaku-3 Strake",
+"cat": "Aero",
+"tech": "generalRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "BodyFlap.cfg",
+"name": "MKS_BodyFlap",
+"title": "BodyFlap",
+"cat": "Aero",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "Evelons.cfg",
+"name": "MKS_Evelons",
+"title": "Evelons",
+"cat": "Aero",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "Fins.cfg",
+"name": "MKS_Fins",
+"title": "Movable fins",
+"cat": "Aero",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "RudderControl.cfg",
+"name": "MKS_RudderControl",
+"title": "Vertical Stabilizer",
+"cat": "Aero",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "VerticalAdapter.cfg",
+"name": "VerticalAdapter",
+"title": "VerticalAdapter",
+"cat": "Aero",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/ARM_Awrist_pitch_join2.cfg",
+"name": "ARM_Awrist_pitch_join2",
+"title": "ARM_Awrist_pitch_join2",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/ARM_lower_arm_boom.cfg",
+"name": "ARM_lower_arm_boom",
+"title": "ARM_lower_arm_boom",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/ARM_shoulder_yaw_join.cfg",
+"name": "ARM_shoulder_yaw_join",
+"title": "ARM_shoulder_yaw_join",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/ARM_upper_arm_boom.cfg",
+"name": "ARM_upper_arm_boom",
+"title": "ARM_upper_arm_boom",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/ARM_wrist_arm_join.cfg",
+"name": "ARM_wrist_arm_join",
+"title": "ARM_wrist_arm_join",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/Grapple_Fixture.cfg",
+"name": "Grapple_Fixture",
+"title": "Grapple_Fixture",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/Main_ARM_end_effector.cfg",
+"name": "Main_ARM_end_effector",
+"title": "ARM_end_effector",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "ARM/Main_ARM_wrist_roll_join.cfg",
+"name": "Main_ARM_wrist_roll_join",
+"title": "ARM_wrist_roll_join",
+"cat": "Robotics",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "Payload/ionX10Engine.cfg",
+"name": "ionX10Engine",
+"title": "Ion_X10 Electric Propulsion System",
+"cat": "Engine",
+"tech": "ionPropulsion",
+"crew": "0",
+"thrust": 1.0
+},
+{
+"mod": "MKShuttle",
+"rel": "Payload/Kermes.cfg",
+"name": "KermesTug",
+"title": "Kermes tug",
+"cat": "Propulsion",
+"tech": "advAerodynamics",
+"crew": "0",
+"thrust": 20.0
+},
+{
+"mod": "MKShuttle",
+"rel": "Payload/KSTug.cfg",
+"name": "KSTug",
+"title": "KSTug",
+"cat": "Propulsion",
+"tech": "advAerodynamics",
+"crew": "0",
+"thrust": 8.0
+},
+{
+"mod": "MKShuttle",
+"rel": "Rocket/Rocket.cfg",
+"name": "LFTRocket",
+"title": "LFT Rocket",
+"cat": "Propulsion",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "MKShuttle",
+"rel": "Rocket/SRB.cfg",
+"name": "SolidBooster",
+"title": "Solid Fuel Booster",
+"cat": "Engine",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 770.0
+},
+{
+"mod": "MKShuttle",
+"rel": "Rocket/SRBCap.cfg",
+"name": "SolidBoosterCap",
+"title": "Solid Booster cap",
+"cat": "Engine",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 46.0
+},
+{
+"mod": "MKShuttle",
+"rel": "Rocket/SRBDecoupler.cfg",
+"name": "SRBDecoupler",
+"title": "SRBSeparator",
+"cat": "Coupling",
+"tech": "aerodynamicSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "AeroLandingLegs/AeroLandingLeg-L.cfg",
+"name": "KRE-AeroLeg-L",
+"title": "LT-37L Landing Gear",
+"cat": "Ground",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "AeroLandingLegs/AeroLandingLeg-M.cfg",
+"name": "KRE-AeroLeg-M",
+"title": "LT-37M Landing Gear",
+"cat": "Ground",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "AeroLandingLegs/old/AeroLandingLeg-L.cfg",
+"name": "ITSLeg-L-KRE",
+"title": "LT-37L Landing Gear",
+"cat": "none",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "AeroLandingLegs/old/AeroLandingLeg-M.cfg",
+"name": "ITSLeg-M-KRE",
+"title": "LT-37M Landing Gear",
+"cat": "none",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "BoosterWing/BoosterWing.cfg",
+"name": "BoosterWingKRE",
+"title": "Deployable Wing",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "BoosterWing/BoosterWingsMount.cfg",
+"name": "BoosterWingsMountKRE",
+"title": "Deployable Wing Base",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "ColdGasThruster/ColdGasThruster-L.cfg",
+"name": "HotGasThruster-L",
+"title": "Advanced Vernier Thruster Large",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "ColdGasThruster/ColdGasThruster-M.cfg",
+"name": "HotGasThruster-M",
+"title": "Advanced Vernier Thruster Medium",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "DockingPort/DockingPort.cfg",
+"name": "CapsuleDockingPort1",
+"title": "Aerodynamic Docking Port",
+"cat": "Coupling",
+"tech": "advMetalworks",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "Engine/Engine.cfg",
+"name": "SmallCapsuleEngine",
+"title": "SuperDraco Engine",
+"cat": "Engine",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 90.0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "Engine/EngineRCS.cfg",
+"name": "SmallCapsuleEngineRCS",
+"title": "SuperDraco Engine RCS",
+"cat": "Engine",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 90.0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "FuelTank/FuelTank.cfg",
+"name": "DragonFuelTank",
+"title": "Dragon Fuel Tank",
+"cat": "FuelTank",
+"tech": "fuelSystems",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "GridFins/GridFin L.cfg",
+"name": "Grid Fin L",
+"title": "Grid Fin Large",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "GridFins/GridFin M.cfg",
+"name": "Grid Fin M",
+"title": "Grid Fin Medium",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "GridFins/GridFin S.cfg",
+"name": "Grid Fin S",
+"title": "Grid Fin Small",
+"cat": "Aero",
+"tech": "advAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "GridFinsTitanium/GridFin Titanium L.cfg",
+"name": "Grid Fin L Titanium",
+"title": "T-222 \"Nemesis\" Grid Fin Large",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "GridFinsTitanium/GridFin Titanium M.cfg",
+"name": "Grid Fin M Titanium",
+"title": "T-222 \"Nemesis\" Grid Fin Medium",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "GridFinsTitanium/GridFin Titanium S.cfg",
+"name": "Grid Fin S Titanium",
+"title": "T-222 \"Nemesis\" Grid Fin Small",
+"cat": "Aero",
+"tech": "advAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HeatShield/HeatShield-M.cfg",
+"name": "Heatshield-M",
+"title": "Dragon Heat Shield",
+"cat": "Thermal",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/HexLegMountL.cfg",
+"name": "KRE-HexLegsMountL",
+"title": "Glenn Leg Mount Large",
+"cat": "Ground",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/HexLegMountM.cfg",
+"name": "KRE-HexLegsMountM",
+"title": "Glenn Leg Mount Medium",
+"cat": "Ground",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/HexLegsL.cfg",
+"name": "KRE-HexLegsL",
+"title": "Glenn Legs Large",
+"cat": "Ground",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/HexLegsM.cfg",
+"name": "KRE-HexLegsM",
+"title": "Glenn Legs Medium",
+"cat": "Ground",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/old/HexLegMountL.cfg",
+"name": "HexLegsMountL",
+"title": "Glenn Leg Mount Large",
+"cat": "none",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/old/HexLegMountM.cfg",
+"name": "HexLegsMountM",
+"title": "Glenn Leg Mount Medium",
+"cat": "none",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/old/HexLegsL.cfg",
+"name": "HexLegsL",
+"title": "Glenn Legs Large",
+"cat": "none",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "HexLegs/old/HexLegsM.cfg",
+"name": "HexLegsM",
+"title": "Glenn Legs Medium",
+"cat": "none",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "ShepardLegs/ShepardLegs-M.cfg",
+"name": "KRE-ShepardLeg-M",
+"title": "New Shepard Landing Leg Medium",
+"cat": "Ground",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "ShepardLegs/ShepardLegs-S.cfg",
+"name": "KRE-ShepardLeg-S",
+"title": "New Shepard Landing Leg Small",
+"cat": "Ground",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "ShepardLegs/old/ShepardLegs-M.cfg",
+"name": "ShepardLeg-M",
+"title": "Shepard Leg Medium",
+"cat": "none",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "ShepardLegs/old/ShepardLegs-S.cfg",
+"name": "ShepardLeg-S",
+"title": "Shepard Leg Small",
+"cat": "none",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/FalconLegs-L.cfg",
+"name": "KRE-FalconLeg-L",
+"title": "Falcon Landing Gear Large",
+"cat": "Ground",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/FalconLegs-M.cfg",
+"name": "KRE-FalconLeg-M",
+"title": "Falcon Landing Gear Medium",
+"cat": "Ground",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/FalconLegs-S.cfg",
+"name": "KRE-FalconLeg-S",
+"title": "Falcon Landing Gear Small",
+"cat": "Ground",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/StageLegsMk2-L.cfg",
+"name": "KRE-FalconLegMk2-L",
+"title": "Falcon Landing Gear Mk2 Large",
+"cat": "Ground",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/StageLegsMk2-M.cfg",
+"name": "KRE-FalconLegMk2-M",
+"title": "Falcon Landing Gear Mk2 Medium",
+"cat": "Ground",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/old/SpaceXLegs-L.cfg",
+"name": "SpaceXLegs-XL",
+"title": "Falcon Landing Gear Large",
+"cat": "none",
+"tech": "heavyLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/old/SpaceXLegs-M.cfg",
+"name": "SpaceXLegs-L",
+"title": "Falcon Landing Gear Medium",
+"cat": "none",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "StageLegs/old/SpaceXLegs-S.cfg",
+"name": "SpaceXLegs-S",
+"title": "Falcon Landing Gear Small",
+"cat": "none",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "Trunk/Trunk.cfg",
+"name": "TrunkServiceModule",
+"title": "Trunk",
+"cat": "Payload",
+"tech": "commandModules",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "KerbalReusabilityExpansion",
+"rel": "Trunk/TrunkFin.cfg",
+"name": "TrunkFin",
+"title": "Trunk Fin",
+"cat": "Aero",
+"tech": "start",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_ElevonSquished.cfg",
+"name": "TailControlSurface",
+"title": "AT-AVL \"Kelvin\" Thermal Engine Protection Control Surface",
+"cat": "Aero",
+"tech": "aviation",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_OPR_OMSEngine.cfg",
+"name": "zephyrOMS",
+"title": "AT-AVL \"Zephyr\" Monpropellant Propulsion Engine",
+"cat": "Engine",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 30.0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_OPR_OMSEngineTwo.cfg",
+"name": "galeOMS",
+"title": "AT-AVL \"Gale\" Liquid Fuelled Propulsion Engine",
+"cat": "Engine",
+"tech": "precisionPropulsion",
+"crew": "0",
+"thrust": 100.0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_cargoBay.cfg",
+"name": "x-37_cargoBay",
+"title": "Mk-X Modular Cargo Bay",
+"cat": "Payload",
+"tech": "highAltitudeFlight",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_cargoBay.cfg",
+"name": "X-37_cargoBay",
+"title": "Mk-X Cargo Bay (deprecated)",
+"cat": "none",
+"tech": "Unresearcheable",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_crewModule.cfg",
+"name": "x-37_crewModule",
+"title": "AT-AVL \"Barium\" Aerodynamic Crewed Command Module",
+"cat": "Pods",
+"tech": "supersonicFlight",
+"crew": "1",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_droneCore.cfg",
+"name": "x-37_droneCore",
+"title": "Mk-X \"Bravo\" Aerodynamic Drone Core",
+"cat": "Pods",
+"tech": "supersonicFlight",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_LFO.cfg",
+"name": "x-37_lfoSlice",
+"title": "Mk-X LFO Tank",
+"cat": "Propulsion",
+"tech": "highAltitudeFlight",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_LqfOx_RCS.cfg",
+"name": "x-37_biSlice",
+"title": "Mk-X Integrated Bi-Propellant Reaction Control System",
+"cat": "Control",
+"tech": "highAltitudeFlight",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_MP.cfg",
+"name": "x-37_MP_Tank",
+"title": "AT-AVL \"Caesium\" Aerodynamic Monopropellant Storage Module",
+"cat": "Propulsion",
+"tech": "highAltitudeFlight",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_RCS.cfg",
+"name": "x-37_monoSlice",
+"title": "Mk-X Integrated Monopropellant Reaction Control System",
+"cat": "Control",
+"tech": "highAltitudeFlight",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_scienceModule.cfg",
+"name": "AT_SciLab",
+"title": "AT-AVL \"Wells\" Aerodynamic Crewed Science Module",
+"cat": "Science",
+"tech": "highAltitudeFlight",
+"crew": "1",
+"thrust": 0
+},
+{
+"mod": "Benjee10_X-37B",
+"rel": "Parts/CONFIG_X-37B_XeGas.cfg",
+"name": "x-37_XeGas_Tank",
+"title": "AT-AVL \"Osmium\" Aerodynamic Xenon Gas Storage Module",
+"cat": "Propulsion",
+"tech": "highAltitudeFlight",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_aftFuselage.cfg",
+"name": "benjee10_shuttle_aftFuselage",
+"title": "OV-100 Aft Fuselage Module",
+"cat": "Structural",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_airlock-inline.cfg",
+"name": "benjee10_shuttle_airlock-inline",
+"title": "OV-100 Payload Bay Inline Airlock",
+"cat": "Utility",
+"tech": "heavyAerodynamics",
+"crew": "1",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_bodyFlap.cfg",
+"name": "benjee10_shuttle_bodyFlap",
+"title": "OV-100 Body Flap",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_crewTube1.cfg",
+"name": "benjee10_shuttle_crewTube1",
+"title": "OV-100 Payload Bay Crew Tunnel A",
+"cat": "Structural",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_crewTube2.cfg",
+"name": "benjee10_shuttle_crewTube2",
+"title": "OV-100 Payload Bay Crew Tunnel B",
+"cat": "Structural",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_crewTubeAdapter.cfg",
+"name": "benjee10_shuttle_crewTubeAdapter",
+"title": "OV-100 Payload Bay Crew Tunnel Adapter",
+"cat": "Structural",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_crewTubeT.cfg",
+"name": "benjee10_shuttle_crewTubeT",
+"title": "OV-100 Payload Bay Crew Tunnel T",
+"cat": "Structural",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_crewTubeZ.cfg",
+"name": "benjee10_shuttle_crewTubeZ",
+"title": "OV-100 Payload Bay Crew Tunnel Z",
+"cat": "Structural",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_deltaWing.cfg",
+"name": "benjee10_shuttle_deltaWing",
+"title": "OV-100 Delta Wing",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_elevon1.cfg",
+"name": "benjee10_shuttle_elevon1",
+"title": "OV-100 Outer Elevon",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_elevon2.cfg",
+"name": "benjee10_shuttle_elevon2",
+"title": "OV-100 Inner Elevon",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_forwardFuselage.cfg",
+"name": "benjee10_shuttle_forwardFuselage",
+"title": "OV-100 Forward Fuselage Module",
+"cat": "Pods",
+"tech": "heavyAerodynamics",
+"crew": "7",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_kuBand.cfg",
+"name": "benjee10_shuttle_kuBand",
+"title": "OV-100 Ku Band Antenna",
+"cat": "Communication",
+"tech": "automation",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_longeron.cfg",
+"name": "benjee10_shuttle_longeron",
+"title": "OV-100 Payload Bay Longeron Attachment Point",
+"cat": "Structural",
+"tech": "automation",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_mainGear.cfg",
+"name": "benjee10_shuttle_mainGear",
+"title": "OV-100 Main Gear",
+"cat": "Ground",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_midFuselage.cfg",
+"name": "benjee10_shuttle_midFuselage",
+"title": "OV-100 Mid Fuselage Section",
+"cat": "Payload",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_noseGear.cfg",
+"name": "benjee10_shuttle_noseGear",
+"title": "OV-100 Nose Gear",
+"cat": "Ground",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_ODS.cfg",
+"name": "benjee10_shuttle_ODS",
+"title": "OV-100 Payload Bay Docking Adapter",
+"cat": "Utility",
+"tech": "heavyAerodynamics",
+"crew": "2",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_payloadTruss.cfg",
+"name": "benjee10_shuttle_payloadTruss",
+"title": "OV-100 Payload Bay Structural Truss",
+"cat": "Structural",
+"tech": "automation",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_rudder.cfg",
+"name": "benjee10_shuttle_rudder",
+"title": "OV-100 Vertical Stabilizer",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_spaceLab.cfg",
+"name": "benjee10_shuttle_spaceLab",
+"title": "OV-100 Payload Bay Research Module Type A",
+"cat": "Science",
+"tech": "heavyAerodynamics",
+"crew": "4",
+"thrust": 0
+},
+{
+"mod": "Benjee10_shuttleOrbiter",
+"rel": "Parts/OV_spaceLab_short.cfg",
+"name": "benjee10_shuttle_spaceLab_Short",
+"title": "OV-100 Payload Bay Research Module Type B",
+"cat": "Science",
+"tech": "heavyAerodynamics",
+"crew": "3",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-0/SEP_24_HOPPY.cfg",
+"name": "SEP_24_HOPPY",
+"title": "#LOC_SEP_24_HOPPY_title",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-0/SEP_24_SHIP_PROTO_BODY.cfg",
+"name": "SEP_24_SHIP_PROTO_BODY",
+"title": "#LOC_SEP_24_SHIP_PROTO_BODY_title",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-0/SEP_24_SHIP_PROTO_NOSE.cfg",
+"name": "SEP_24_SHIP_PROTO_NOSE",
+"title": "#LOC_SEP_24_SHIP_PROTO_NOSE_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-0/SEP_24_STRUCTURAL.cfg",
+"name": "SEP_24_STRUCTURAL",
+"title": "#LOC_SEP_24_STRUCTURAL_title",
+"cat": "Structural",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_CARGO.cfg",
+"name": "SEP_24_SHIP_CARGO",
+"title": "#LOC_SEP_24_SHIP_CARGO_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_CARGO_EXP.cfg",
+"name": "SEP_24_SHIP_CARGO_EXP",
+"title": "#LOC_SEP_24_SHIP_CARGO_EXP_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_CORE.cfg",
+"name": "SEP_24_SHIP_CORE",
+"title": "#LOC_SEP_24_SHIP_CORE_title",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_CORE_EXP.cfg",
+"name": "SEP_24_SHIP_CORE_EXP",
+"title": "#LOC_SEP_24_SHIP_CORE_EXP_title",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_NOSECONE.cfg",
+"name": "SEP_24_SHIP_NOSECONE",
+"title": "#LOC_SEP_24_SHIP_NOSECONE_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_NOSECONE_EXP.cfg",
+"name": "SEP_24_SHIP_NOSECONE_EXP",
+"title": "#LOC_SEP_24_SHIP_NOSECONE_EXP_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_PEZ.cfg",
+"name": "SEP_24_SHIP_PEZ",
+"title": "#LOC_SEP_24_SHIP_PEZ_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_24_SHIP_PEZ_EXP.cfg",
+"name": "SEP_24_SHIP_PEZ_EXP",
+"title": "#LOC_SEP_24_SHIP_PEZ_EXP_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_25_BOOSTER_CLUSTER.cfg",
+"name": "SEP_25_BOOSTER_CLUSTER",
+"title": "#LOC_SEP_25_BOOSTER_CLUSTER_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 1000.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_25_BOOSTER_GRIDFIN.cfg",
+"name": "SEP_25_BOOSTER_GRIDFIN",
+"title": "#LOC_SEP_25_BOOSTER_GRIDFIN_title",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-1/SEP_25_BOOSTER_HSR.cfg",
+"name": "SEP_25_BOOSTER_HSR",
+"title": "#LOC_SEP_25_BOOSTER_HSR_title",
+"cat": "Coupling",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-2/SEP_25_SHIP_CARGO.cfg",
+"name": "SEP_25_SHIP_CARGO",
+"title": "#LOC_SEP_25_SHIP_CARGO_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-2/SEP_25_SHIP_CORE.cfg",
+"name": "SEP_25_SHIP_CORE",
+"title": "#LOC_SEP_25_SHIP_CORE_title",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-2/SEP_25_SHIP_PEZ.cfg",
+"name": "SEP_25_SHIP_PEZ",
+"title": "#LOC_SEP_25_SHIP_PEZ_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_BOOSTER_CLUSTER.cfg",
+"name": "SEP_26_BOOSTER_CLUSTER",
+"title": "#LOC_SEP_26_BOOSTER_CLUSTER_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 1.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_BOOSTER_GRIDFIN.cfg",
+"name": "SEP_26_BOOSTER_GRIDFIN",
+"title": "#LOC_SEP_26_BOOSTER_GRIDFIN_title",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_SHIP_CARGO.cfg",
+"name": "SEP_26_SHIP_CARGO",
+"title": "#LOC_SEP_26_SHIP_CARGO_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_SHIP_CORE.cfg",
+"name": "SEP_26_SHIP_CORE",
+"title": "#LOC_SEP_26_SHIP_CORE_title",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_SHIP_DOCKING_HARDWARE_F.cfg",
+"name": "SEP_26_SHIP_DOCKING_HARDWARE_F",
+"title": "#LOC_SEP_26_SHIP_DOCKING_HARDWARE_F_title",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_SHIP_DOCKING_HARDWARE_M.cfg",
+"name": "SEP_26_SHIP_DOCKING_HARDWARE_M",
+"title": "#LOC_SEP_26_SHIP_DOCKING_HARDWARE_M_title",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_SHIP_NOSECONE.cfg",
+"name": "SEP_26_SHIP_NOSECONE",
+"title": "#LOC_SEP_26_SHIP_NOSECONE_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/BL-3/SEP_26_SHIP_PEZ.cfg",
+"name": "SEP_26_SHIP_PEZ",
+"title": "#LOC_SEP_26_SHIP_PEZ_title",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_23_RAPTOR2_SL_RB.cfg",
+"name": "SEP_23_RAPTOR2_SL_RB",
+"title": "#LOC_SEP_23_RAPTOR2_SL_RB_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 564.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_23_RAPTOR2_SL_RC.cfg",
+"name": "SEP_23_RAPTOR2_SL_RC",
+"title": "#LOC_SEP_23_RAPTOR2_SL_RC_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 564.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_23_RAPTOR_VAC.cfg",
+"name": "SEP_23_RAPTOR_VAC",
+"title": "#LOC_SEP_23_RAPTOR_VAC_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 633.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_24_R1C.cfg",
+"name": "SEP_24_R1C",
+"title": "#LOC_SEP_24_R1C_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 454.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_24_R1V.cfg",
+"name": "SEP_24_R1V",
+"title": "#LOC_SEP_24_R1V_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 490.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_26_R3_SL_B.cfg",
+"name": "SEP_26_R3_SL_B",
+"title": "#LOC_SEP_26_R3_SL_B_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 613.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_26_R3_SL_C.cfg",
+"name": "SEP_26_R3_SL_C",
+"title": "#LOC_SEP_26_R3_SL_C_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 613.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_26_R3_VAC.cfg",
+"name": "SEP_26_R3_VAC",
+"title": "#LOC_SEP_26_R3_VAC_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 674.0
+},
+{
+"mod": "StarshipExpansionProject",
+"rel": "Parts/Raptor/SEP_26_R3_VAC_G.cfg",
+"name": "SEP_26_R3_VAC_G",
+"title": "#LOC_SEP_26_R3_VAC_G_title",
+"cat": "Engine",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 674.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Bagorah9/TE_19_F910_S1_Engine.cfg",
+"name": "TE_19_F910_S1_Engine",
+"title": "VL-9D \"Octopus\" Liquid Fuel Engine",
+"cat": "Engine",
+"tech": "heavyRocketry",
+"crew": "0",
+"thrust": 1600.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Bagorah9/TE_19_F910_S1_Tank.cfg",
+"name": "TE_19_F910_S1_Tank",
+"title": "Bagorah K1-125 Tank",
+"cat": "Propulsion",
+"tech": "heavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Bagorah9/TE_19_F910_S2_Engine.cfg",
+"name": "TE_19_F910_S2_Engine",
+"title": "RU-1C \"Marlin\" Vacuum Engine",
+"cat": "Engine",
+"tech": "advRocketry",
+"crew": "0",
+"thrust": 352.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Bagorah9/TE_19_F910_S2_Tank.cfg",
+"name": "TE_19_F910_S2_Tank",
+"title": "Bagorah K2-42 Tank",
+"cat": "FuelTank",
+"tech": "heavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Falcon1/TE_21_F1_Fairing_Half.cfg",
+"name": "TE_21_F1_Fairing_Half",
+"title": "Mothra Aerodynamic Fairing",
+"cat": "Payload",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Falcon1/TE_F1_Interstage.cfg",
+"name": "TE_F1_Interstage",
+"title": "TE-6B Small Stack Decoupler",
+"cat": "Coupling",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Falcon1/TE_F1_PayloadFairing.cfg",
+"name": "TE_F1_PayloadFairing",
+"title": "Mothra Aerodynamic Fairing Adapter",
+"cat": "Payload",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Falcon1/TE_F1_S1_Engine.cfg",
+"name": "TE_F1_S1_Engine",
+"title": "RU-1Ci \"Marlin 1Ci\" Booster Engine",
+"cat": "Engine",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 198.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Falcon1/TE_F1_S1_Tank.cfg",
+"name": "TE_F1_S1_Tank",
+"title": "Mothra B1-21 Fueltank",
+"cat": "Propulsion",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Falcon1/TE_F1_S2_Engine.cfg",
+"name": "TE_F1_S2_Engine",
+"title": "Tetra VAC Engine",
+"cat": "Engine",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 26.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Falcon1/TE_F1_S2_Tank.cfg",
+"name": "TE_F1_S2_Tank",
+"title": "Mothra B2-52 Fueltank",
+"cat": "Propulsion",
+"tech": "basicRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/FALCON_CLAMP/FALCON_CLAMP.cfg",
+"name": "TE_Ghidorah_Erector",
+"title": "Ghidorah Launcher Platform",
+"cat": "Structural",
+"tech": "specializedConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/FALCON_CLAMP/TE_Ghidorah_Erector_2.cfg",
+"name": "TE_Ghidorah_Erector_2",
+"title": "Ghidorah 40 Launcher Platform",
+"cat": "Structural",
+"tech": "specializedConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/FALCON_CLAMP/TE_Ghidorah_Erector_3.cfg",
+"name": "TE_Ghidorah_Erector_3",
+"title": "Bagorah 40 Launcher Platform",
+"cat": "Structural",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE2_19_F9_CGT.cfg",
+"name": "TE2_19_F9_CGT",
+"title": "Advanced Haddock Gas Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE2_19_F9_Merlin_1D.cfg",
+"name": "TE2_19_F9_Merlin_1D",
+"title": "DF-1K Marlin Liquid Fuel Engine",
+"cat": "Propulsion",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 250.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_F9_Fairing.cfg",
+"name": "TE_19_F9_Fairing",
+"title": "G-01 Fairing Half",
+"cat": "Payload",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_F9_Fairing_Adapter.cfg",
+"name": "TE_F9_Fairing_Adapter",
+"title": "T-25 Fairing Adapter",
+"cat": "Payload",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_F9_S1_Engine.cfg",
+"name": "TE_19_F9_S1_Engine",
+"title": "VL-9R \"Octopus\" Liquid Fuel Engine",
+"cat": "Propulsion",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 2560.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_F9_S1_Interstage.cfg",
+"name": "TE_19_F9_S1_Interstage",
+"title": "VC-13B Booster Guidance Unit",
+"cat": "Coupling",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_F9_S1_Tank.cfg",
+"name": "TE_19_F9_S1_Tank",
+"title": "Ghidorah K1-180 Tank",
+"cat": "Propulsion",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_F9_S2_Engine.cfg",
+"name": "TE_19_F9_S2_Engine",
+"title": "RU-1K \"Marlin\" Vacuum Engine",
+"cat": "Engine",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 580.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_F9_S2_Tank.cfg",
+"name": "TE_19_F9_S2_Tank",
+"title": "Ghidorah K2-81 Tank",
+"cat": "Propulsion",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_19_FH_NoseCone.cfg",
+"name": "TE_19_FH_NoseCone",
+"title": "GH-01 Nose Cone Guidance Unit",
+"cat": "Pods",
+"tech": "advMetalworks",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_21_F9_Extended_Fairing.cfg",
+"name": "TE_21_F9_Extended_Fairing",
+"title": "G-02 Extended Fairing Half",
+"cat": "Payload",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_21_Rideshare_Adapter_0625.cfg",
+"name": "TE_21_Rideshare_Adapter_0625",
+"title": "T-625 Rideshare Adapter",
+"cat": "Payload",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_21_Rideshare_Adapter_TOP.cfg",
+"name": "TE_21_Rideshare_Adapter_TOP",
+"title": "T-625 Top Rideshare Adapter",
+"cat": "Payload",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_23_F9_S1_Engine_Empty.cfg",
+"name": "TE_19_F9_S1_Octaweb",
+"title": "VL-9S \"Octopus\" Structure",
+"cat": "Structural",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_23_F9_S2_RCS.cfg",
+"name": "TE_F9_S2_RCS",
+"title": "3-way Barracuda Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TE_FH_Decoupler.cfg",
+"name": "TE_FH_Decoupler",
+"title": "GH-02 Booster Decoupler",
+"cat": "Coupling",
+"tech": "advMetalworks",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/Ghidorah9/TT_21_Rideshare_Adapter_03125.cfg",
+"name": "TT_21_Rideshare_Adapter_03125",
+"title": "T-3125 Rideshare Adapter",
+"cat": "Payload",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganV2/TE_19_C-Dragon_Heatshield.cfg",
+"name": "TE_19_C-Dragon_Heatshield",
+"title": "PICA-289 Heatshield",
+"cat": "Thermal",
+"tech": "landing",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganV2/TE_19_C-Dragon_Pod.cfg",
+"name": "TE_19_C-Dragon_Pod",
+"title": "Gigan Command Pod",
+"cat": "Pods",
+"tech": "spaceExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganV2/TE_19_C-Dragon_SolarPanel.cfg",
+"name": "TE_CargoV2_Panel",
+"title": "WK-41 1x4 Solar Array",
+"cat": "Electrical",
+"tech": "largeElectrics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganV2/TE_19_C-Dragon_Trunk.cfg",
+"name": "TE_19_C-Dragon_Trunk",
+"title": "SRC-9 Unpressurized Cargo Trunk",
+"cat": "Payload",
+"tech": "spaceExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganV2/TE_19_C_Dragon_Decoupler.cfg",
+"name": "TE_19_C_Dragon_Decoupler",
+"title": "VC-13C SpaceCraft Separator",
+"cat": "Coupling",
+"tech": "spaceExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganV2/TE_19_C_Dragon_Nosecone.cfg",
+"name": "TE_19_C-Dragon_Nosecone",
+"title": "SX-21 Aerodynamic Shroud",
+"cat": "Aero",
+"tech": "spaceExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganV2/TE_19_C_Dragon_Solar_Shield.cfg",
+"name": "TE_19_C_Dragon_Solar_Shield",
+"title": "UD-7 Aerodynamic Cover",
+"cat": "Aero",
+"tech": "spaceExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganXL/TE_21_DXL_Docking.cfg",
+"name": "TE_21_DXL_Docking",
+"title": "Gigan XL Avionics Module",
+"cat": "Pods",
+"tech": "commandModules",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganXL/TE_21_DXL_RCS.cfg",
+"name": "TE_21_DXL_RCS",
+"title": "Advanced 3-way Barracuda Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganXL/TE_21_DXL_Storage.cfg",
+"name": "TE_21_DXL_Storage",
+"title": "Gigan XL Storage Container",
+"cat": "Cargo",
+"tech": "spaceExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/GiganXL/TE_21_DXL_Utility.cfg",
+"name": "TE_21_DXL_Utility",
+"title": "Gigan XL Utility Head",
+"cat": "Utility",
+"tech": "composites",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/RodanV2/TE_CD2_CARGO.cfg",
+"name": "TE_20_CargoRodan",
+"title": "Rodan Cargo Pod",
+"cat": "Pods",
+"tech": "commandModules",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/RodanV2/TE_CD2_POD.cfg",
+"name": "TE_18_DRAGONV2_POD",
+"title": "Rodan Command Pod",
+"cat": "Pods",
+"tech": "commandModules",
+"crew": "4",
+"thrust": 228.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/RodanV2/TE_CD2_POD_I4.cfg",
+"name": "TE_18_DRAGONV2_POD_I4",
+"title": "Rodan Tourism Command Pod",
+"cat": "Pods",
+"tech": "commandModules",
+"crew": "4",
+"thrust": 228.0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/RodanV2/TE_CD2_SHIELD.cfg",
+"name": "TE_18_DRAGONV2_HEATSHIELD",
+"title": "PICA-K Advanced Heatshield",
+"cat": "Thermal",
+"tech": "advLanding",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraExploration",
+"rel": "Parts/RodanV2/TE_CD2_TRUNK.cfg",
+"name": "TE_18_DRAGONV2_TRUNK",
+"title": "RVS-42 Unpressurized Cargo Trunk",
+"cat": "Payload",
+"tech": "largeElectrics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Gaira/TT_G1_AFT.cfg",
+"name": "TT_G1_AFT",
+"title": "Gaira Docking AFT",
+"cat": "Utility",
+"tech": "composites",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Gaira/TT_G1_BASE.cfg",
+"name": "TT_G1_BASE",
+"title": "Gaira Base Station",
+"cat": "Utility",
+"tech": "commandModules",
+"crew": "2",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Gaira/TT_G1_RCS.cfg",
+"name": "TT_G1_RCS",
+"title": "Advanced 3-way G1 RCS Thruster",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Gaira/TT_G1_SOLAR.cfg",
+"name": "TT_G1_SOLAR",
+"title": "WK-45 1x5 Solar Array",
+"cat": "Electrical",
+"tech": "advElectrics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Gaira/TT_G1_Thuster.cfg",
+"name": "TT_G1_Thuster",
+"title": "Advanced 1-way Boost Engine",
+"cat": "Control",
+"tech": "advFlightControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Gaira/TT_G1_TOP.cfg",
+"name": "TT_G1_TOP",
+"title": "Gaira Window Dome Top part crew Haven-1 Haven",
+"cat": "Utility",
+"tech": "commandModules",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_IRI_ADAPTER.cfg",
+"name": "TT_19_IRI_ADAPTER",
+"title": "T-63 Payload adapter",
+"cat": "Structural",
+"tech": "composites",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_IRI_AIRONE.cfg",
+"name": "TT_19_IRI_AIRONE",
+"title": "Communotron 04 Aviation Relay Antenna",
+"cat": "Communication",
+"tech": "basicScience",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_IRI_ANTENNA_1.cfg",
+"name": "TT_19_IRI_ANTENNA_1",
+"title": "HG-6 Phased Array Antenna",
+"cat": "Communication",
+"tech": "precisionEngineering",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_IRI_ANTENNA_2.cfg",
+"name": "TT_19_IRI_ANTENNA_2",
+"title": "Communotron 42",
+"cat": "Communication",
+"tech": "miniaturization",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_IRI_BODY.cfg",
+"name": "TT_19_IRI_BODY",
+"title": "IRD-66 \"Dysprosium\" Probe Core",
+"cat": "Pods",
+"tech": "unmannedTech",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_IRI_SOLAR.cfg",
+"name": "TT_19_IRI_SOLAR",
+"title": "WK-49 1x2 Solar Array",
+"cat": "Electrical",
+"tech": "advElectrics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_NH_Antenna.cfg",
+"name": "TT_19_NH_Antenna",
+"title": "Communotron UHG-01",
+"cat": "Communication",
+"tech": "automation",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_19_NH_BODY.cfg",
+"name": "TT_19_NH_BODY",
+"title": "OST-3 \"Paneer\" Probe Core",
+"cat": "Pods",
+"tech": "advUnmanned",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "TundraTechnologies",
+"rel": "Parts/Sats/TT_20_SL_Dish.cfg",
+"name": "TT_20_SL_Dish",
+"title": "SL-2 Short Range Broadband Antenna",
+"cat": "Communication",
+"tech": "precisionEngineering",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/CA_decals/CA_decalFlag.cfg",
+"name": "CA_decalFlag",
+"title": "CA - Shuttle Right Wing Flag",
+"cat": "Utility",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/CA_decals/CA_decalName.cfg",
+"name": "CA_decalName",
+"title": "CA - Shuttle Name Plate",
+"cat": "Utility",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/CA_decals/CA_decalSide.cfg",
+"name": "CA_decalSide",
+"title": "CA - Shuttle Side Decal US",
+"cat": "Utility",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/engines/CA_STME.cfg",
+"name": "CA_STME",
+"title": "CA - ST-25 \"Toelle\" Liquid Fuel Engine",
+"cat": "Engine",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 700.0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/engines/OMSEngine.cfg",
+"name": "OMSEngineA",
+"title": "CA - O-90 Orbital Engine",
+"cat": "Engine",
+"tech": "propulsionSystems",
+"crew": "0",
+"thrust": 50.0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/engines/OMSEngineA.cfg",
+"name": "OMSEngine",
+"title": "CA - O-90 Orbital Engine Offset",
+"cat": "Engine",
+"tech": "propulsionSystems",
+"crew": "0",
+"thrust": 50.0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/BodyFlap.cfg",
+"name": "BodyFlap",
+"title": "CA - Mk3 Body Flap",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/Bottom100.cfg",
+"name": "Bottom100",
+"title": "CA - Shuttle Bottom 100",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/Bottom25.cfg",
+"name": "Bottom25",
+"title": "CA - Shuttle Bottom 25",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/Bottom50.cfg",
+"name": "Bottom50",
+"title": "CA - Shuttle Bottom 50",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/BuranButt.cfg",
+"name": "BuranButt",
+"title": "CA - Refurbished OMS Mount",
+"cat": "FuelTank",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/CAdelta.cfg",
+"name": "CADelta",
+"title": "CA - Mk3 Shuttle Delta Wing",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/CArudder.cfg",
+"name": "CArudder",
+"title": "CA - Mk3 Shuttle Split Rudder",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/CAstrake.cfg",
+"name": "CAStrake",
+"title": "CA - Mk3 Shuttle Wing Strake",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/CA_Elevon1.cfg",
+"name": "CA_Elevon1",
+"title": "CA - Mk3 Elevon Small",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/CA_Elevon2.cfg",
+"name": "CA_Elevon2",
+"title": "CA - Mk3 Elevon Bigger",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/NoseCone.cfg",
+"name": "NoseCone",
+"title": "CA - Forward Reaction Control System",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/OMSPodDUO.cfg",
+"name": "ShuttleOMSDUO",
+"title": "CA - Mk3 Orbital Manuevering Pods",
+"cat": "Control",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/RCSB.cfg",
+"name": "RCSB",
+"title": "CA - Refurbished Aft RCS",
+"cat": "Control",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/ShuttleB.cfg",
+"name": "ShuttleB",
+"title": "CA - Mk3 Lifting Body B",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/ShuttleBottomLong.cfg",
+"name": "ShuttleBottomLong",
+"title": "CA - Mk3 Lifting Body A",
+"cat": "Aero",
+"tech": "heavyAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/ShuttleC_body.cfg",
+"name": "ShuttleC_Body",
+"title": "CA - Shuttle C Engine Mount",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/ShuttleC_Nose.cfg",
+"name": "ShuttleC_Nose",
+"title": "CA - Shuttle C Nosecone",
+"cat": "Aero",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/mk3_Shuttle/ShuttleTruss.cfg",
+"name": "ShuttleTruss",
+"title": "CA - CRG Truss",
+"cat": "Structural",
+"tech": "specializedConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/Airlock.cfg",
+"name": "Airlock",
+"title": "CA - Shuttle Airlock",
+"cat": "Utility",
+"tech": "specializedConstruction",
+"crew": "2",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAEDO.cfg",
+"name": "CA_EDO",
+"title": "CA - Extended Duration Pallet",
+"cat": "FuelTank",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAfoodS.cfg",
+"name": "CAfoodS",
+"title": "CA - Extended Mission Supplies",
+"cat": "none",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAFuelCell.cfg",
+"name": "CAFuelCell",
+"title": "CA - Fuel Cell",
+"cat": "Utility",
+"tech": "electrics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAMMU.cfg",
+"name": "CAMMU",
+"title": "CA - Manned Manuevering Unit",
+"cat": "Pods",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAMMUport.cfg",
+"name": "CA_MMUport",
+"title": "CA - MMU Port",
+"cat": "Coupling",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAMMUrack.cfg",
+"name": "MMUrack",
+"title": "CA - MMU Rack",
+"cat": "Coupling",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAMMUrackE.cfg",
+"name": "MMUrackE",
+"title": "CA - MMU Engineer Rack",
+"cat": "Coupling",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAreservetank.cfg",
+"name": "CA_Reservetank",
+"title": "CA - Reserve Fuel Tank",
+"cat": "FuelTank",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAstorage1.cfg",
+"name": "CAstorage1",
+"title": "CA - Storage Box",
+"cat": "none",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/CAsunshade.cfg",
+"name": "CAsunshade",
+"title": "CA - SE-5 Sunshade",
+"cat": "Payload",
+"tech": "specializedConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/ELCPallet.cfg",
+"name": "ELCPallet",
+"title": "CA - E2 Pallet",
+"cat": "Payload",
+"tech": "specializedConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/ETdecoupler.cfg",
+"name": "ETdecoupler",
+"title": "CA - External Tank Decoupler 3.75m",
+"cat": "Coupling",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/ETdecoupler5m.cfg",
+"name": "ETdecoupler5m",
+"title": "CA - External Tank Decoupler 5m",
+"cat": "Coupling",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/ICCpallet.cfg",
+"name": "CAICC",
+"title": "CA - ISPP V2",
+"cat": "Payload",
+"tech": "specializedConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/payloadUtilities/SLpallet.cfg",
+"name": "SLpallet",
+"title": "CA - Science Pallet Plus",
+"cat": "Payload",
+"tech": "specializedConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CAET.cfg",
+"name": "CA_ET",
+"title": "CA - External Tank",
+"cat": "FuelTank",
+"tech": "largeVolumeContainment",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CAETbutt.cfg",
+"name": "CA_ETbutt",
+"title": "CA - External Tank Cap",
+"cat": "FuelTank",
+"tech": "largeVolumeContainment",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CAETnose.cfg",
+"name": "CA_ETnose",
+"title": "CA - External Tank Nosecone",
+"cat": "FuelTank",
+"tech": "largeVolumeContainment",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CAET_extension.cfg",
+"name": "CA_ET_extension",
+"title": "CA - External Tank Extension",
+"cat": "FuelTank",
+"tech": "largeVolumeContainment",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CASRB4.cfg",
+"name": "CA_SRB4",
+"title": "CA - SRB-4",
+"cat": "Engine",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 2000.0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CASRBchute.cfg",
+"name": "CA_SRBchute",
+"title": "CA - SRB-4 Return System",
+"cat": "Utility",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CA_boosterPack.cfg",
+"name": "CA_boosterPack",
+"title": "CA - SRB-4 Separator Pack",
+"cat": "Engine",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 60.0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CA_decouplerSRB.cfg",
+"name": "CA_decouplerSRB",
+"title": "CA - Booster Decoupler",
+"cat": "Coupling",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CA_drogue.cfg",
+"name": "CA_drogue",
+"title": "CA - Shuttle Drogue",
+"cat": "Utility",
+"tech": "advConstruction",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CA_launchClampA.cfg",
+"name": "CA_launchClampA",
+"title": "CA - Shuttle Launch Clamp",
+"cat": "Structural",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/shuttleStack/CA_SRBnose.cfg",
+"name": "CA_SRBnose",
+"title": "CA - SRB-4 Separator Nosecone",
+"cat": "Engine",
+"tech": "heavierRocketry",
+"crew": "0",
+"thrust": 35.0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/CargoBays/CRG-100R.cfg",
+"name": "CRG_100R",
+"title": "SPT - CRG-100R Cargo Bay",
+"cat": "Payload",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/CargoBays/CRG-150.cfg",
+"name": "CRG_150",
+"title": "SPT - CRG-150 Cargo Bay",
+"cat": "Payload",
+"tech": "experimentalAerodynamics",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/Spacelab/Adapter.cfg",
+"name": "adapter",
+"title": "SPT - A3 Tunnel Adapter",
+"cat": "Structural",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/Spacelab/CrawlTube.cfg",
+"name": "crawltube",
+"title": "SPT - S4 Structural Tunnel",
+"cat": "Structural",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/Spacelab/ExperimentAirlock.cfg",
+"name": "experimentairlock",
+"title": "RS-3 Experiment Airlock",
+"cat": "Science",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/Spacelab/InlineAirlock.cfg",
+"name": "inlineairlock",
+"title": "SPT - I7 Inline Airlock",
+"cat": "Utility",
+"tech": "advExploration",
+"crew": "1",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/Spacelab/Spacelab.cfg",
+"name": "spacelab",
+"title": "SPT - 14 \"Igloo\" Integrated Science Facility",
+"cat": "Science",
+"tech": "advExploration",
+"crew": "2",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/Spacelab/Spacelab_Short.cfg",
+"name": "spacelab_Short",
+"title": "SPT - 7 \"Iglet\" Intergrated Science Facility",
+"cat": "Science",
+"tech": "advExploration",
+"crew": "2",
+"thrust": 0
+},
+{
+"mod": "Cormorant Aeronology",
+"rel": "Assets/SPT/Spacelab/ZJoint.cfg",
+"name": "zjoint",
+"title": "SPT - Z5 Structural Tunnel",
+"cat": "Structural",
+"tech": "advExploration",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "WildBlueIndustries/Mk-33",
+"rel": "Parts/Control/Mk33Cockpit.cfg",
+"name": "Mk33Cockpit",
+"title": "Mk-33 Cockpit",
+"cat": "Pods",
+"tech": "veryHeavyRocketry",
+"crew": "12",
+"thrust": 0
+},
+{
+"mod": "WildBlueIndustries/Mk-33",
+"rel": "Parts/Control/RCSPod/RCSPod.cfg",
+"name": "wbiMk33RCSPod",
+"title": "Vernier 5-Way RCS Thruster",
+"cat": "Control",
+"tech": "specializedControl",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "WildBlueIndustries/Mk-33",
+"rel": "Parts/FuelTank/Mk33AftTank.cfg",
+"name": "Mk33AftTank",
+"title": "Mk-33 Aft Tank",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "WildBlueIndustries/Mk-33",
+"rel": "Parts/FuelTank/Mk33AftTankHollow.cfg",
+"name": "Mk33AftTankHollow",
+"title": "Mk-33 Aft Tank (Hollow)",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "WildBlueIndustries/Mk-33",
+"rel": "Parts/FuelTank/Mk33FwdTank.cfg",
+"name": "Mk33FwdTank",
+"title": "Mk-33 Forward Tank",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "WildBlueIndustries/Mk-33",
+"rel": "Parts/FuelTank/Mk33MidTank.cfg",
+"name": "Mk33MidTank",
+"title": "Mk-33 Mid Tank",
+"cat": "FuelTank",
+"tech": "veryHeavyRocketry",
+"crew": "0",
+"thrust": 0
+},
+{
+"mod": "WildBlueIndustries/Mk-33",
+"rel": "Parts/Utility/mk33Airlock.cfg",
+"name": "wbiMk33Airlock",
+"title": "Mk-33 External Airlock",
+"cat": "Utility",
+"tech": "advConstruction",
+"crew": "2",
+"thrust": 0
+}
+]
