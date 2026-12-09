@@ -25,6 +25,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 VIEWER = os.environ.get('SDI_VIEWER_DIR', os.path.join(os.path.expanduser('~'), 'SDI-TechTreeViewer'))
 OUTDIR = sys.argv[1] if len(sys.argv) > 1 else os.path.normpath(
     os.path.join(HERE, '..', '..', 'GameData', 'S-D-I-Overhaul', 'TechTree', 'zzSpaceProgramLines'))
+# per-node project icons (icons/projects/<node id>.png); a node without one falls back to the stock/rp0 icon below
+PROJICONS = os.path.normpath(os.path.join(HERE, '..', '..', 'GameData', 'S-D-I-Overhaul', 'icons', 'projects'))
+# stock icon used when a node has no project icon and the table below names an rp0_/cwp_ icon (those are not shipped)
+STOCKICON = {'LV': 'RDicon_rocketry-general', 'PRG': 'RDicon_rocketry-veryHeavy', 'SC': 'RDicon_commandmodules',
+             'HW': 'RDicon_construction-general', 'PHW': 'RDicon_construction-advanced', 'ST': 'RDicon_construction-specialized'}
 _BASE = os.path.join(VIEWER, 'base_parts.json')
 R = json.load(open(os.path.join(HERE, 'lineparts.json'), encoding='utf-8'))
 # which parts have an engine module (from the last launch's part list)
@@ -42,10 +47,12 @@ ROWDESC = {'Eng': 'rocket engines and motors', 'Tank': 'propellant tanks', 'Stru
 Y = {('US', r): 1635 + 60 * i for i, r in enumerate(ROWS)}
 Y.update({('SU', r): 1960 + 60 * i for i, r in enumerate(ROWS)})
 ERA = {'US': {10: 'Redstone & Vanguard', 20: 'Thor, Atlas & Mercury', 45: 'Titan II, Agena & Gemini', 90: 'Centaur, Titan III, Delta & MOL',
-              160: 'Saturn I & Apollo', 300: 'Saturn IB, Titan IV & Lunar Module', 550: 'Saturn V & Skylab',
-              1000: 'Shuttle, EELV & Falcon', 1500: 'SLS, Starship & NewSpace'},
+              160: 'Saturn I & Apollo', 300: 'Saturn IB, Lunar Module & Pegasus', 550: 'Saturn V, Skylab, Titan LDC, Taurus & Minotaur',
+              1000: 'Shuttle, Titan IV, Delta II-IV, Atlas II-V & Falcon', 1500: 'Saturn II & MLV, SLS, Starship & NewSpace',
+              2250: 'Starship Block 3'},
        'SU': {10: 'R-7 Semyorka', 20: 'Vostok & Kosmos', 45: 'Soyuz & Tsyklon', 90: 'Blok D & Briz', 160: 'Proton & Lunar Soyuz',
-              300: 'LK Lander', 550: 'N1 & Salyut', 1000: 'Zenit, Energia, Mir & Zhuque-2', 1500: 'Mars Expedition & Zhuque-3'}}
+              300: 'LK Lander', 550: 'N1 & Salyut', 1000: 'Zenit, Energia, Mir & Zhuque-2', 1500: 'Zhuque-3 & Mars Expedition',
+              2250: 'Mars Expedition'}}
 NAT = {'US': 'NATO', 'SU': 'Eastern Bloc'}
 I = 'S-D-I-Overhaul/icons/'
 TANKICON = {10: I + 'SDItank', 20: I + 'SDItank', 45: I + 'SDItank', 90: 'RDicon_fuelSystems', 160: 'RDicon_fuelSystems-advanced',
@@ -53,7 +60,7 @@ TANKICON = {10: I + 'SDItank', 20: I + 'SDItank', 45: I + 'SDItank', 90: 'RDicon
             1500: 'CommunityTechTree/UI/ctt_icon_exoticFuelStorage'}
 STRICON = {10: 'RDicon_construction-general', 20: 'RDicon_construction-general', 45: I + 'rp0_icon_agena', 90: 'RDicon_construction-advanced',
            160: 'RDicon_automation', 300: 'RDicon_metalworks-advanced', 550: I + 'rp0_icon_gridfins', 1000: 'CommunityTechTree/UI/ctt_icon_exoticAlloys',
-           1500: 'CommunityTechTree/UI/ctt_icon_exoticAlloys'}
+           1500: 'CommunityTechTree/UI/ctt_icon_exoticAlloys', 2250: 'CommunityTechTree/UI/ctt_icon_exoticAlloys'}
 SYSICON = {10: 'RDicon_electrics', 20: 'RDicon_electrics', 45: I + 'rp0_icon_rcs', 90: 'RDicon_electrics-advanced', 160: 'RDicon_electrics-large',
            300: 'RDicon_electrics-specialized', 550: 'RDicon_electrics-experimental', 1000: 'CommunityTechTree/UI/ctt_icon_highTechElectricalSystems',
            1500: 'CommunityTechTree/UI/ctt_icon_highTechElectricalSystems'}
@@ -276,6 +283,9 @@ for p in R:
     if era == 'UNMAPPED': unm.append((p['mod'], p['folder'], p['name'])); continue
     r = row(p)
     if r is None: continue
+    # Advanced Gemini (lunar lander stages, Arrow / Long Ferry / Lunar Recon service modules): spacecraft
+    # hardware, so the era spacecraft node instead of the launch vehicle node (2026-12-08)
+    if p['mod'] == 'Bluedog_DB' and p['folder'] == 'Gemini' and era == 160 and r in ('Eng', 'Tank'): r = 'Sys'
     # spacecraft tanks/propulsion go with the launch vehicle that flew the spacecraft
     if p['mod'] == 'Tantares' and r in ('Eng', 'Tank') and fam(p['name']) in SC_LAUNCHER_ERA:
         era = SC_LAUNCHER_ERA[fam(p['name'])]
@@ -359,7 +369,8 @@ MODNEEDS = {'Bluedog_DB': 'Bluedog_DB', 'Tantares': 'Tantares', 'TantaresLV': 'T
             'StarshipExpansionProject': 'StarshipExpansionProject', 'TundraExploration': 'TundraExploration',
             'KerbalReusabilityExpansion': 'KerbalReusabilityExpansion', 'Cormorant Aeronology': 'CormorantAeronology',
             'TundraTechnologies': 'TundraTechnologies', 'Benjee10_shuttleOrbiter': 'Benjee10_shuttleOrbiter',
-            'MKShuttle': 'MKShuttle', 'ORANGES': 'ORANGES', 'PhotonCorp': 'PhotonCorp'}
+            'MKShuttle': 'MKShuttle', 'ORANGES': 'ORANGES', 'PhotonCorp': 'PhotonCorp',
+            'RocketMotorMenagerie': 'RocketMotorMenagerie'}
 TYPES = {'LV': ('Eng', 'Tank'), 'SC': ('Crew', 'Sys'), 'HW': ('Struct',), 'ST': ('Stn',)}
 TYPENAME = {'LV': 'launch vehicle', 'SC': 'spacecraft', 'HW': 'launch vehicle hardware', 'ST': 'space station',
             'PRG': 'modern rocket program', 'PHW': 'modern program hardware'}
@@ -371,11 +382,13 @@ GATE = {
     'LV': {10: ['basicRocketry', 'earlyTanks'], 20: ['generalRocketry', 'basicTanks'], 45: ['advRocketry', 'generalTanks'],
            90: ['heavyRocketry', 'fuelSystems'], 160: ['heavierRocketry', 'advFuelSystems'], 300: ['specializedrocketry', 'largeVolumeContainment'],
            550: ['veryHeavyRocketry', 'highPerformanceFuelSystems'], 1000: ['experimentalRocketry', 'specializedFuelStorage'],
-           1500: ['giganticRocketry', 'exoticFuelStorage']},
+           1500: ['giganticRocketry', 'exoticFuelStorage'],
+           2250: ['colossalRocketry', 'extremeFuelStorage']},   # Colossal tier: program nodes only (Starship Block 3, MEK)
     'SC': {10: ['survivability'], 20: ['reentryPods1'], 45: ['enhancedSurvivability'], 90: ['simpleCommandModules'], 160: ['commandModules'],
            300: ['heavyCommandModules'], 550: ['specializedCommandModules'], 1000: ['cuttingEdgeCommandModules'], 1500: ['earlyCommandCenters']},
     'HW': {10: ['structures1'], 20: ['basicConstruction'], 45: ['generalConstruction'], 90: ['advConstruction'], 160: ['specializedConstruction'],
-           300: ['advMetalworks'], 550: ['metaMaterials'], 1000: ['cuttingEdgeConstruction'], 1500: ['nearFutureConstruction']},
+           300: ['advMetalworks'], 550: ['metaMaterials'], 1000: ['cuttingEdgeConstruction'], 1500: ['nearFutureConstruction'],
+           2250: ['orbitalAssembly']},
     'ST': {90: ['recycling'], 160: ['hydroponics'], 300: ['earlyOrbitalModules'], 550: ['shortTermHabitation'],
            1000: ['longTermHabitation'], 1500: ['longTermHabitation']},
 }
@@ -453,7 +466,7 @@ COST_SHARE = {'LV': 0.5, 'PRG': 0.5, 'SC': 0.5, 'ST': 0.5, 'HW': 0.25, 'PHW': 0.
 
 
 def proj_cost(p):
-    return max(1, int(p['era'] * COST_SHARE[p['t']] + 0.5))
+    return max(1, int(p['era'] * (p.get('share') or COST_SHARE[p['t']]) + 0.5))
 
 
 # ---------------- modern rocket PROGRAMS (eras 1000 / 1500) ----------------
@@ -463,21 +476,38 @@ def proj_cost(p):
 # era spacecraft nodes. Program nodes need the same main-tree gates as the era's launch vehicle project.
 PROGRAMS = [  # (side, era, key, title, icon, description of what is inside)
     ('US', 1000, 'Shuttle', 'Space Shuttle', I + 'rp0_icon_shuttle',
-     'the Space Shuttle launch stack: external tanks, solid and liquid boosters, main engines and recovery hardware (Cormorant Aeronology, the ORANGES STS external tank, Mini Kerbal Shuttle stack)'),
-    ('US', 1000, 'SaturnMLV', 'Saturn MLV (Uprated Saturn V)', I + 'rp0_icon_F1',
-     'the Modified Launch Vehicle studies: Saturn V uprated with strap-on boosters - the AJ-260 based Sarnus-BR-425 solid booster, Sarnus LRB liquid boosters and the S-IE tank (BDB)'),
-    ('US', 1000, 'EELV', 'Delta IV & Atlas V', I + 'rp0_icon_RS68',
-     'the Delta IV and Atlas V launchers and the other BDB rockets of the era, including Japanese designs'),
+     'the Space Shuttle launch stack: external tanks, solid and liquid boosters, main engines and recovery hardware (Cormorant Aeronology, the ORANGES STS external tank and Liquid Rocket Boosters, the PhotonCorp RSRB-4 booster, the Rocket Motor Menagerie RS-25 family, Mini Kerbal Shuttle stack)'),
+    # Small solid launchers on the MODERN line (split 2026-12-08): Pegasus (1990) on Early Modern (300),
+    # Taurus/Athena/Minotaur/Peacekeeper on Modern (550). Small, simple solid rockets from missile stages.
+    ('US', 300, 'Pegasus', 'Pegasus', I + 'rp0_icon_RS68',
+     'the air-launched Pegasus solid rocket with its HAPS upper stage: Orion 50/38 motors, wing, fins and fairing (BDB)'),
+    ('US', 550, 'SmallSolid', 'Taurus, Athena & Minotaur', I + 'rp0_icon_RS68',
+     'the 1980s-2000s solid-fuel launchers built from missile stages: Peacekeeper, Taurus, Athena and Minotaur I, with their avionics, interstages, fins and fairings (BDB)'),
+    # Traditional heavy line (split 2026-12-08): the 1989-91 versions on Super Heavy (1000).
+    ('US', 1000, 'EELV', 'Titan IV, Delta II & Atlas II/III', I + 'rp0_icon_LR87',
+     'Titan IV (SRMU booster and fairings), Titan III Commercial fairings, Delta II and Delta III, the IUS upper stage, Atlas II/III (Bossart-ADLV balloon tanks, booster skirt and fins) and the other BDB rockets of the era'),
+    # Delta IV & Atlas V: also on Super Heavy, but behind the Titan IV / Delta II / Atlas II program it
+    # evolved from (its required parent), at a discount (2026-12-08)
+    ('US', 1000, 'DeltaIV', 'Delta IV & Atlas V', I + 'rp0_icon_RS68',
+     'Delta IV (RS-68 common booster cores, DCSS upper stage, Heavy decouplers) and Atlas V (RD-180 common core booster, solid boosters, Centaur III) with their adapters and fairings (BDB)'),
+    # Titan LDC: 3.125m tanks only (runs on Titan engines). The concept dates from 1966 (LDC-2, Titan 3L2/3L4),
+    # contemporary with Saturn V, so it sits on Very Heavy Rocketry (550) at a reduced cost
+    # (Gigantic -> Super Heavy -> Very Heavy, 2026-12-08)
+    ('US', 550, 'TitanLDC', 'Titan LDC', I + 'rp0_icon_LR87',
+     'the unflown Titan Large Diameter Core (1966 LDC-2, Titan 3L2/3L4, and its late-1980s Barbarian revival): the wide Herakles first and second stage tanks, their avionics unit, engine mounts, interstage, adapters, nose cone and 3.5m fairing bases (BDB)'),
     ('US', 1000, 'Falcon', 'Falcon & Dragon', I + 'rp0_icon_falcon9',
      'SpaceX Falcon 1, Falcon 9 and Falcon Heavy with the Dragon spacecraft (Tundra Exploration), plus reusable-booster legs, grid fins and trunk (Kerbal Reusability Expansion)'),
     ('US', 1000, 'Electron', 'Electron & Astra', 'RDicon_rocketry-general',
      'Rocket Lab Electron, Astra and Helios small launchers (KODS)'),
-    ('US', 1500, 'Saturn2', 'Saturn II', I + 'rp0_icon_J2',
-     'the Saturn II study (S-II based Saturns): the S-ID stage-and-a-half booster, S-IVC / S-IVF stages, the J-2T aerospike, cryogenic stage radiators, SNAP-29 power and wide Saturn adapters (BDB)'),
+    # Gigantic (1500) heavy line: the unflown heavy-lift studies plus SLS (merged / moved 2026-12-08)
+    ('US', 1500, 'Saturn2', 'Saturn II & MLV', I + 'rp0_icon_J2',
+     'the Saturn V successor studies. Saturn II (S-II based Saturns): the S-ID stage-and-a-half booster, S-IVC / S-IVF stages, the J-2T aerospike, cryogenic stage radiators, SNAP-29 power and wide Saturn adapters. Saturn MLV (Modified Launch Vehicle): Saturn V uprated with strap-on boosters - the AJ-260 based Sarnus-BR-425 solid booster, Sarnus LRB liquid boosters and the S-IE tank (BDB)'),
     ('US', 1500, 'Artemis', 'Project Artemis (SLS & Orion)', I + 'rp0_icon_orion',
      'the Space Launch System and Orion spacecraft (Artemis construction kit) and BDB rockets of the era'),
     ('US', 1500, 'Starship', 'Starship', I + 'rp0_icon_raptor',
-     'SpaceX Starship and Super Heavy: Raptor engines, boosters, ships and flaps (Starship Expansion Project)'),
+     'early SpaceX Starship and Super Heavy: the suborbital hopper and prototype, Block 1 and Block 2 ships, the Block 1 booster and Raptor 1 and 2 engines (Starship Expansion Project)'),
+    ('US', 2250, 'Starship3', 'Starship Block 3', I + 'rp0_icon_raptor',
+     'the later SpaceX Starship: Block 3 ship and Super Heavy booster, Raptor 3 engines and docking hardware (Starship Expansion Project)'),
     ('US', 1500, 'NewSpace', 'Vulcan, Neutron & Terran', I + 'rp0_icon_atlas',
      'ULA Vulcan, Rocket Lab Neutron and Relativity Terran 1 (KODS)'),
     ('SU', 1000, 'Energia', 'Energia & Zenit', I + 'rp0_icon_RD170',
@@ -486,13 +516,35 @@ PROGRAMS = [  # (side, era, key, title, icon, description of what is inside)
      'LandSpace Zhuque-2 (KODS)'),
     ('SU', 1500, 'Zhuque3', 'Zhuque-3', I + 'rp0_icon_raptor',
      'LandSpace Zhuque-3 reusable launcher (KODS)'),
-    ('SU', 1500, 'MEK', 'Mars Expedition (MEK)', ICON[('SU', 'Eng')][1500],
+    ('SU', 2250, 'MEK', 'Mars Expedition (MEK)', ICON[('SU', 'Eng')][1500],
      'the Soviet Mars expedition complex launch and propulsion hardware (Tantares)'),
 ]
 PROG_ERA = {(s, k): e for s, e, k, *_ in PROGRAMS}
-PHWNAME = {'Shuttle': 'Space Shuttle Hardware', 'SaturnMLV': 'Saturn MLV Hardware', 'EELV': 'Delta IV & Atlas V Hardware',
+# High-tech programs hang off the MODERN rocketry line (Experimental Modern / Cutting-Edge / Near Future)
+# instead of the heavy line, still with the fuel-tank node of their tier (2026-12-08). The era keeps
+# chronology: no modern rocket unlocks before much older designs.
+PROG_GATE = {
+    'Pegasus':   ['earlymodernrocketry', 'largeVolumeContainment'],          # split 2026-12-08
+    'SmallSolid': ['modernrocketry', 'highPerformanceFuelSystems'],
+    'Falcon':    ['experimentalmodernrocketry', 'specializedFuelStorage'],
+    'Electron':  ['experimentalmodernrocketry', 'specializedFuelStorage'],
+    'Zhuque2':   ['experimentalmodernrocketry', 'specializedFuelStorage'],   # earlier than Zhuque-3 (2026-12-08)
+    'Zhuque3':   ['cuttingedgerocketry', 'exoticFuelStorage'],
+    'NewSpace':  ['cuttingedgerocketry', 'exoticFuelStorage'],
+    'Starship':  ['cuttingedgerocketry', 'exoticFuelStorage'],
+    'Starship3': ['nearfuturerocketry', 'extremeFuelStorage'],
+}
+# small launchers are cheap side branches: 25% of the tier (hardware 12.5%) instead of 50% / 25%
+PROG_SHARE = {'Electron': (0.25, 0.125), 'Zhuque2': (0.25, 0.125), 'Pegasus': (0.25, 0.125), 'SmallSolid': (0.25, 0.125),
+              'DeltaIV': (0.25, 0.125),
+              'TitanLDC': (0.375, 0.1875)}   # tank-only family: between a full program and a small launcher
+# program that must be researched first (drawn as a line from the previous program, 2026-12-08)
+PROG_AFTER = {'DeltaIV': 'EELV'}
+PHWNAME = {'Shuttle': 'Space Shuttle Hardware', 'EELV': 'Titan IV, Delta II & Atlas II/III Hardware', 'DeltaIV': 'Delta IV & Atlas V Hardware',
+           'Pegasus': 'Pegasus Hardware',
+           'TitanLDC': 'Titan LDC Hardware', 'Starship3': 'Starship Block 3 Hardware', 'SmallSolid': 'Taurus, Athena & Minotaur Hardware',
            'Falcon': 'Falcon & Dragon Hardware', 'Electron': 'Electron & Astra Hardware', 'Energia': 'Energia & Zenit Hardware',
-           'Zhuque2': 'Zhuque-2 Hardware', 'Saturn2': 'Saturn II Hardware', 'Artemis': 'SLS & Orion Hardware',
+           'Zhuque2': 'Zhuque-2 Hardware', 'Saturn2': 'Saturn II & MLV Hardware', 'Artemis': 'SLS & Orion Hardware',
            'Starship': 'Starship Hardware', 'NewSpace': 'Vulcan, Neutron & Terran Hardware', 'Zhuque3': 'Zhuque-3 Hardware',
            'MEK': 'Mars Expedition Hardware'}
 REL = {p['name']: p.get('rel') or '' for p in NEW}
@@ -502,7 +554,15 @@ def prog_key(nat, r, era, mod, name):
     rel = REL.get(name, '')
     if mod == 'Cormorant Aeronology': return 'Shuttle'
     if mod in ('TundraExploration', 'KerbalReusabilityExpansion'): return 'Falcon'
-    if mod == 'StarshipExpansionProject': return 'Starship'
+    if mod == 'StarshipExpansionProject': return 'Starship3' if name.startswith('SEP_26_') else 'Starship'   # SEP_26 = Block 3 / Raptor 3
+    if mod == 'Bluedog_DB' and nat == 'US':
+        if name.startswith('bluedog_LDC_'): return 'TitanLDC'                      # Titan Large Diameter Core
+        if re.match(r'bluedog_(SRMU$|Titan4_|CELV_|Atlas_CELV_)', name): return 'EELV'   # Titan IV + Atlas II/III
+        # chronology fix: 1980s-2000s rockets BDB files with its 1960s families
+        if re.match(r'bluedog_(Delta2_|DeltaK_|DeltaIII_|Titan3_Commercial|IUS_)', name): return 'EELV'   # Delta II/III, Titan III Commercial, IUS
+        if re.match(r'bluedog_(Pegasus_|HAPS_)', name): return 'Pegasus'
+        if re.match(r'bluedog_(Taurus_|Athena3?_|Minotaur1?_|Peacekeeper_)', name): return 'SmallSolid'
+        if re.match(r'bluedog_(AtlasV_|DeltaIV_|Delta4_|DCSS_|CentaurIII_|MB60$|Delta_GEM60$)', name): return 'DeltaIV'   # 2002 EELVs (GEM-60 flew only on Delta IV M+)
     if mod == 'Benjee10_Orion': return 'Artemis'
     if mod == 'KODS':
         if 'Parts/Zhuque3' in rel: return 'Zhuque3'
@@ -511,7 +571,7 @@ def prog_key(nat, r, era, mod, name):
         return 'NewSpace'
     if r in ('Eng', 'Tank', 'Struct', 'Sys') and era in (1000, 1500):
         if mod == 'Bluedog_DB' and nat == 'US' and era == 1000 and re.match(r'bluedog_saturn_', name, re.I):
-            return 'SaturnMLV' if re.search(r'_(S1E|LRB|AJ260)', name) else 'Saturn2'
+            return 'Saturn2'   # Saturn II and Saturn MLV share one program node (merged 2026-12-08)
         if mod == 'Bluedog_DB' and nat == 'US': return 'EELV' if era == 1000 else 'Artemis'
         if mod in ('Tantares', 'TantaresLV') and nat == 'SU': return 'Energia' if era == 1000 else 'MEK'
     return None
@@ -543,12 +603,25 @@ for key, it in _hw_moves:
 #                                       decoupler and the SRB mounting bracket. Everything else in ORANGES
 #                                       (inline ET, LRBs, Shuttle-C, sidemount, Jupiter, NLS...) keeps its
 #                                       balanced main-tree node.
-#   Not included on purpose: PhotonCorp RSRBs (keep their balanced main-tree nodes) and the Shuttle Orbiter
-#   Construction Kit (it has no separate engines/tanks; orbiter parts stay in their spaceplane nodes).
+#   Added 2026-12-08 (boosters, tanks and engines only, plus the hardware that goes with them):
+#   PhotonCorp                        - RSRB-4, the real 4-segment Shuttle SRB, and its radial separator.
+#                                       The other RSRB sizes, the nose and the avionics keep their nodes.
+#   ORANGES                           - the Shuttle Liquid Rocket Booster: LRB tank, engine mount, nose, separator
+#   Rocket Motor Menagerie            - the RS-25 family as flown/studied for the Shuttle: Cotopaxi (69:1),
+#                                       Osorno (50:1), Kilimanjaro (35:1). Later derivatives (Ceraunius,
+#                                       Ishtar, Arsia) keep their main-tree nodes.
+#   Cormorant Aeronology              - its two External Tank decouplers (3.75m / 5m) -> Space Shuttle Hardware
+#   Not included on purpose: stock parts (stay in the main tree) and the orbiter kits (spaceplane nodes).
 SHUTTLE_EXTRA = [
     ('MKShuttle', lambda n, t: n in ('LFTRocket', 'SolidBooster', 'SolidBoosterCap', 'SRBDecoupler')),
-    ('ORANGES', lambda n, t: n in ('oranges_ET_STS', 'oranges_ET_STS_Decoupler', 'oranges_ET_SRB_Mount')),
+    ('ORANGES', lambda n, t: n in ('oranges_ET_STS', 'oranges_ET_STS_Decoupler', 'oranges_ET_SRB_Mount',
+                                   'oranges_lrb_hydrolox_tank', 'oranges_lrb_hydrolox_mount4x',
+                                   'oranges_lrb_nose', 'oranges_lrb_radialDecoupler3125')),
+    ('PhotonCorp', lambda n, t: n in ('PC_4Seg_RSRM', 'PC_RSRM_RadialDecoupler')),
+    ('RocketMotorMenagerie', lambda n, t: n in ('rmm_cotopaxi', 'rmm_osorno', 'rmm_kilimanjaro')),
+    ('Cormorant Aeronology', lambda n, t: n in ('ETdecoupler', 'ETdecoupler5m')),
 ]
+SHUTTLE_HW = {'oranges_lrb_nose'}   # filed as 'Engine' by its mod, but it is booster hardware
 if os.path.exists(_BASE):
     _have = {it[1] for its in PROG.values() for it in its}
     for bp in json.load(open(_BASE, encoding='utf-8'))['parts']:
@@ -559,7 +632,7 @@ if os.path.exists(_BASE):
         if not n or n in _have or (v.get('TechHidden') or '').lower() == 'true': continue
         for m, rule in SHUTTLE_EXTRA:
             if mod == m and rule(n, t):
-                if v.get('category') in ('Coupling', 'Structural', 'Aero', 'Payload'):
+                if v.get('category') in ('Coupling', 'Structural', 'Aero', 'Payload') or n in SHUTTLE_HW:
                     PROGHW[('US', 'Shuttle')].append((mod, n, t))        # -> Space Shuttle Hardware
                 else:
                     PROG[('US', 'Shuttle')].append((mod, n, t))
@@ -567,21 +640,29 @@ if os.path.exists(_BASE):
 
 proj = []
 # x positions: spread each modern bracket to the right inside the launch-vehicle gap
-_px = {1000: -1000, 1500: -560}
+_px = {300: COLX[300] + DX['US'] - 69,   # Pegasus: midway between the era-160 Eastern node and the NATO Saturn IB project
+       550: COLX[550] + DX['US'] - 59,   # Taurus/Minotaur: midway between the era-300 Eastern node and the NATO Saturn V project
+       1000: -970, 1500: -560, 2250: -560}
+# fixed x for a program that does not fit the left-to-right run of its bracket
+PROG_X = {'TitanLDC': COLX[550] + DX['SU'] + 56}   # right of the era-550 Eastern node, before the Shuttle bracket
 for s, e, k, title, icon, desc in sorted(PROGRAMS, key=lambda p: (p[1], p[0] != 'US')):
     items = PROG.get((s, k), [])
     if not items: continue
-    parents = [(g, 'BOTTOM', 'TOP') if shifted(CORE[g]['y']) > PROJ_Y['LV'] else (g, 'TOP', 'BOTTOM') for g in GATE['LV'][e]]
+    parents = [(g, 'BOTTOM', 'TOP') if shifted(CORE[g]['y']) > PROJ_Y['LV'] else (g, 'TOP', 'BOTTOM') for g in PROG_GATE.get(k, GATE['LV'][e])]
+    if k in PROG_AFTER: parents.append((f'sdi{SIDE[s]}_PRG_{PROG_AFTER[k]}', 'RIGHT', 'LEFT'))
+    share, hshare = PROG_SHARE.get(k, (None, None))
     if e == 1500: _px[1500] = max(_px[1500], _px[1000] + 18)   # leave a gap after the Shuttle-era bracket
+    if e == 2250: _px[2250] = max(_px[2250], _px[1500] + 18)   # Colossal tier after the Artemis-era bracket
+    x = PROG_X.get(k, _px[e])
     proj.append(dict(id=f'sdi{SIDE[s]}_PRG_{k}', nat=s, t='PRG', era=e, title=title, items=items, parents=parents,
-                     x=_px[e], y=PROJ_Y['LV'], icon=icon, desc=desc))
+                     x=x, y=PROJ_Y['LV'], icon=icon, desc=desc, share=share))
     hw = PROGHW.get((s, k), [])
     if hw:   # the program's own hardware node, straight in line with it in the hardware gap
         hparents = [(g, 'BOTTOM', 'TOP') if shifted(CORE[g]['y']) > PROJ_Y['HW'] else (g, 'TOP', 'BOTTOM') for g in GATE['HW'][e]]
         proj.append(dict(id=f'sdi{SIDE[s]}_PHW_{k}', nat=s, t='PHW', era=e, title=PHWNAME[k], items=hw, parents=hparents,
-                         x=_px[e], y=PROJ_Y['HW'], icon=STRICON[e],
+                         x=x, y=PROJ_Y['HW'], icon=STRICON[e], share=hshare,
                          desc=f'structures for {title}: adapters, interstages, decouplers, engine mounts, fins and fairings'))
-    _px[e] += 72
+    if k not in PROG_X: _px[e] += 72
 for (s2, k2), its in PROGHW.items():
     assert (s2, k2) in PROG_ERA, k2
 
@@ -624,9 +705,10 @@ w('//                           brackets: engines, tanks, crew vehicle and legs.
 w('//                           rocketry + fuel tank nodes as that era. Replaces era 1000/1500 _LV_.')
 w('//    _PHW_ program hardware = each program own structures node (e.g. Starship Hardware), in line with')
 w('//                           its program in the hardware gap; needs the era construction node.')
-w('//         NATO 1000: Space Shuttle, Saturn MLV (Uprated Saturn V), Delta IV & Atlas V,')
+w('//         NATO 300: Pegasus    550: Taurus, Athena & Minotaur (modern line), Titan LDC (heavy line)')
+w('//         NATO 1000: Space Shuttle, Titan IV Delta II & Atlas II/III, Delta IV & Atlas V (after it),')
 w('//                    Falcon & Dragon, Electron & Astra')
-w('//         NATO 1500: Saturn II, Project Artemis (SLS & Orion), Starship, Vulcan Neutron & Terran')
+w('//         NATO 1500: Saturn II & MLV, Project Artemis (SLS & Orion), Starship, Vulcan Neutron & Terran')
 w('//         Eastern Bloc 1000: Energia & Zenit, Zhuque-2    1500: Zhuque-3, Mars Expedition')
 w('//                                             needs the life support / habitation node of the era.')
 w('//  Projects do NOT chain to the previous project: each only needs its main-tree node(s).')
@@ -642,6 +724,7 @@ w('// ==========================================================================
 w('')
 w('@TechTree:NEEDS[CommunityTechTree]:FINAL')
 w('{')
+PTITLE = {p['id']: p['title'] for p in proj}
 for nat in ('US', 'SU'):
     for t in ('LV', 'PRG', 'SC', 'HW', 'PHW', 'ST'):
         ps = [p for p in proj if p['nat'] == nat and p['t'] == t]
@@ -649,7 +732,7 @@ for nat in ('US', 'SU'):
         w(f'    // ----- {NAT[nat]} {TYPENAME[t]} projects -----')
         for p in ps:
             mods = sorted({MODNEEDS[m] for m, _, _ in p['items'] if MODNEEDS[m]})
-            gates = ' and '.join(CORE[g]['title'] for g, _, _ in p['parents'])
+            gates = ' and '.join((CORE[g]['title'] if g in CORE else PTITLE[g]) for g, _, _ in p['parents'])
             w('    RDNode' + (f':NEEDS[{"|".join(mods)}]' if mods else ''))
             w('    {')
             w(f'        id = {p["id"]}')
@@ -659,7 +742,12 @@ for nat in ('US', 'SU'):
             w(f'        cost = {proj_cost(p)}')
             w('        hideEmpty = False')
             w('        anyToUnlock = False')
-            w(f'        icon = {p["icon"] if t in ("PRG", "PHW") else ICONS[t](nat, p["era"])}')
+            icon = p["icon"] if t in ("PRG", "PHW") else ICONS[t](nat, p["era"])
+            if os.path.exists(os.path.join(PROJICONS, p['id'] + '.png')):   # own project icon wins
+                icon = 'S-D-I-Overhaul/icons/projects/' + p['id']
+            elif '/rp0_' in icon or '/cwp_' in icon:   # borrowed RP-1 / Cold War icons are not shipped with the mod
+                icon = STOCKICON[t]
+            w(f'        icon = {icon}')
             w(f'        pos = {p["x"]},{p["y"]:g},0')
             w('        scale = 0.6')
             for g, lf, lt in p['parents']:
