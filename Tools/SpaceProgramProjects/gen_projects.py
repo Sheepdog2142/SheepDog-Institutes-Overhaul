@@ -370,7 +370,7 @@ MODNEEDS = {'Bluedog_DB': 'Bluedog_DB', 'Tantares': 'Tantares', 'TantaresLV': 'T
             'KerbalReusabilityExpansion': 'KerbalReusabilityExpansion', 'Cormorant Aeronology': 'CormorantAeronology',
             'TundraTechnologies': 'TundraTechnologies', 'Benjee10_shuttleOrbiter': 'Benjee10_shuttleOrbiter',
             'MKShuttle': 'MKShuttle', 'ORANGES': 'ORANGES', 'PhotonCorp': 'PhotonCorp',
-            'RocketMotorMenagerie': 'RocketMotorMenagerie'}
+            'RocketMotorMenagerie': 'RocketMotorMenagerie', 'NearFutureLaunchVehicles': 'NearFutureLaunchVehicles'}
 TYPES = {'LV': ('Eng', 'Tank'), 'SC': ('Crew', 'Sys'), 'HW': ('Struct',), 'ST': ('Stn',)}
 TYPENAME = {'LV': 'launch vehicle', 'SC': 'spacecraft', 'HW': 'launch vehicle hardware', 'ST': 'space station',
             'PRG': 'modern rocket program', 'PHW': 'modern program hardware'}
@@ -523,16 +523,28 @@ PROG_ERA = {(s, k): e for s, e, k, *_ in PROGRAMS}
 # High-tech programs hang off the MODERN rocketry line (Experimental Modern / Cutting-Edge / Near Future)
 # instead of the heavy line, still with the fuel-tank node of their tier (2026-12-08). The era keeps
 # chronology: no modern rocket unlocks before much older designs.
+# Tank balance (2026-12-09): the tank gate matches the program's widest tank, not its era, so the player
+# doesn't have to research 7.5 m / 10 m tank nodes for 2-5 m rockets. The rocketry gate still sets the tier.
+#   High Performance Fuel Systems (5 m): every program whose tanks are 5 m or smaller (Energia/Zenit are 5 m)
+#   Specialized Fuel Storage (7.5 m):    Starship (widest tanks of any program)
+HPF, SFS = 'highPerformanceFuelSystems', 'specializedFuelStorage'
 PROG_GATE = {
     'Pegasus':   ['earlymodernrocketry', 'largeVolumeContainment'],          # split 2026-12-08
-    'SmallSolid': ['modernrocketry', 'highPerformanceFuelSystems'],
-    'Falcon':    ['experimentalmodernrocketry', 'specializedFuelStorage'],
-    'Electron':  ['experimentalmodernrocketry', 'specializedFuelStorage'],
-    'Zhuque2':   ['experimentalmodernrocketry', 'specializedFuelStorage'],   # earlier than Zhuque-3 (2026-12-08)
-    'Zhuque3':   ['cuttingedgerocketry', 'exoticFuelStorage'],
-    'NewSpace':  ['cuttingedgerocketry', 'exoticFuelStorage'],
-    'Starship':  ['cuttingedgerocketry', 'exoticFuelStorage'],
-    'Starship3': ['nearfuturerocketry', 'extremeFuelStorage'],
+    'SmallSolid': ['modernrocketry', HPF],
+    'Shuttle':   ['experimentalRocketry', HPF],
+    'EELV':      ['experimentalRocketry', HPF],
+    'DeltaIV':   ['experimentalRocketry', HPF],
+    'Energia':   ['experimentalRocketry', HPF],
+    'Falcon':    ['experimentalmodernrocketry', HPF],
+    'Electron':  ['experimentalmodernrocketry', HPF],
+    'Zhuque2':   ['experimentalmodernrocketry', HPF],   # earlier than Zhuque-3 (2026-12-08)
+    'Saturn2':   ['giganticRocketry', HPF],
+    'Artemis':   ['giganticRocketry', HPF],
+    'Zhuque3':   ['cuttingedgerocketry', HPF],
+    'NewSpace':  ['cuttingedgerocketry', HPF],
+    'Starship':  ['cuttingedgerocketry', SFS],
+    'Starship3': ['nearfuturerocketry', SFS],
+    'MEK':       ['colossalRocketry', HPF],             # Colossal for its engines; its only tank is tiny
 }
 # small launchers are cheap side branches: 25% of the tier (hardware 12.5%) instead of 50% / 25%
 PROG_SHARE = {'Electron': (0.25, 0.125), 'Zhuque2': (0.25, 0.125), 'Pegasus': (0.25, 0.125), 'SmallSolid': (0.25, 0.125),
@@ -611,12 +623,18 @@ for key, it in _hw_moves:
 #                                       Osorno (50:1), Kilimanjaro (35:1). Later derivatives (Ceraunius,
 #                                       Ishtar, Arsia) keep their main-tree nodes.
 #   Cormorant Aeronology              - its two External Tank decouplers (3.75m / 5m) -> Space Shuttle Hardware
+#   Added 2026-12-09 (user): the 5 m external-tank end pieces, so a Shuttle stack can't be built from the
+#   main tree without the program. The plain NR 5 m tanks stay in High Performance Fuel Systems.
+#   Near Future Launch Vehicles       - NR-C-12800 Fuelled Nosecone and NR-C-6400 Rounded Nosecone (ET nose/cap)
+#   ORANGES                           - Olympus-ET-SDLV Type A inline 5 m tank (derived from the STS ET)
 #   Not included on purpose: stock parts (stay in the main tree) and the orbiter kits (spaceplane nodes).
 SHUTTLE_EXTRA = [
     ('MKShuttle', lambda n, t: n in ('LFTRocket', 'SolidBooster', 'SolidBoosterCap', 'SRBDecoupler')),
     ('ORANGES', lambda n, t: n in ('oranges_ET_STS', 'oranges_ET_STS_Decoupler', 'oranges_ET_SRB_Mount',
                                    'oranges_lrb_hydrolox_tank', 'oranges_lrb_hydrolox_mount4x',
-                                   'oranges_lrb_nose', 'oranges_lrb_radialDecoupler3125')),
+                                   'oranges_lrb_nose', 'oranges_lrb_radialDecoupler3125',
+                                   'oranges_ET_Inline')),
+    ('NearFutureLaunchVehicles', lambda n, t: n in ('nflv-fueltank-nosecone-5-1', 'nflv-fueltank-round-5-1')),
     ('PhotonCorp', lambda n, t: n in ('PC_4Seg_RSRM', 'PC_RSRM_RadialDecoupler')),
     ('RocketMotorMenagerie', lambda n, t: n in ('rmm_cotopaxi', 'rmm_osorno', 'rmm_kilimanjaro')),
     ('Cormorant Aeronology', lambda n, t: n in ('ETdecoupler', 'ETdecoupler5m')),
@@ -662,7 +680,7 @@ for s, e, k, title, icon, desc in sorted(PROGRAMS, key=lambda p: (p[1], p[0] != 
         proj.append(dict(id=f'sdi{SIDE[s]}_PHW_{k}', nat=s, t='PHW', era=e, title=PHWNAME[k], items=hw, parents=hparents,
                          x=x, y=PROJ_Y['HW'], icon=STRICON[e], share=hshare,
                          desc=f'structures for {title}: adapters, interstages, decouplers, engine mounts, fins and fairings'))
-    if k not in PROG_X: _px[e] += 72
+    if k not in PROG_X: _px[e] += 58   # 58, not 72: at 72 the row ran past the R&D screen's right edge (2026-12-09)
 for (s2, k2), its in PROGHW.items():
     assert (s2, k2) in PROG_ERA, k2
 
